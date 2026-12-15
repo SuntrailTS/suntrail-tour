@@ -90,7 +90,9 @@ function CircuitsTabs({ id }: CircuitsTabsProps) {
   const translations = t.raw("circuitTranslations") as Record<string, Record<string, any>>;
   const circuit = { ...sourceCircuit, ...translations[sourceCircuit.slug] };
 
-  const hasItineraryMap = circuit.itinerary.length > 0;
+  // The animated map only knows Namibian towns; circuits elsewhere opt out.
+  const hasItineraryMap =
+    circuit.itinerary.length > 0 && (circuit as { animatedMap?: boolean }).animatedMap !== false;
 
   return (
     <Tabs

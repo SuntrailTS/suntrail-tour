@@ -10,7 +10,15 @@ import { Resend } from "resend";
 import { contactFormSchema } from "@/lib/validation/contact";
 import { escapeHtmlDeep } from "@/lib/escape-html";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Created on first use: Resend throws without a key, and a module-level
+// client would break `next build` wherever RESEND_API_KEY is not set.
+let resendClient: Resend | undefined;
+const resend = {
+  get emails() {
+    resendClient ??= new Resend(process.env.RESEND_API_KEY);
+    return resendClient.emails;
+  },
+};
 
 // While in development (domain not yet verified with Resend), all mail must
 // be sent from this address, and can only be delivered to the email address

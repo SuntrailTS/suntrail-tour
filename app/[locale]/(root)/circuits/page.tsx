@@ -13,20 +13,14 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function CircuitsPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ birding?: string }>;
-}) {
-  // "Birding tours" links arrive as /circuits?birding=1.
-  const { birding } = await searchParams;
+export default async function CircuitsPage() {
   const t = await getTranslations("Tours");
   const home = await getTranslations("Homepage");
   return (
     <>
       <div
         className="rts-breadcrumb-area two circuits-breadcrumb"
-        style={{ backgroundImage: "url('/assets/images/destination/namibia/namibie-botswana.jpg')" }}
+        style={{ backgroundImage: "url('/assets/images/breadcrumb/03.webp')" }}
       >
         <div className="container h-100">
           <div className="breadcrumb-area-wrapper">
@@ -45,7 +39,7 @@ export default async function CircuitsPage({
       </div>
 
       <main id="circuits">
-        <Circuits initialBirding={birding === "1"} />
+        <Circuits />
       </main>
 
       {/* <section className="bg-[#2F6E62] py-20 md:py-28">

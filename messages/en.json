@@ -112,7 +112,6 @@
     "mozambique": "Mozambique",
     "rwanda": "Rwanda",
     "zambia": "Zambia",
-    "uganda": "Uganda",
     "zimbabwe": "Zimbabwe",
     "etosha": "Etosha National Park",
     "namibDesert": "Namib Desert",
@@ -145,7 +144,8 @@
     "classic14Days": "Classic in 14 Days",
     "classicNorthToSouth": "Classic North to South",
     "wildCoastNatureConservation": "Nature and Conservation on the Wild Coast with a Private Guide",
-    "namibiaBotswanaVictoriaFalls": "Namibia – Botswana – Victoria Falls"
+    "namibiaBotswanaVictoriaFalls": "Namibia – Botswana – Victoria Falls",
+    "uganda": "Uganda"
   },
   "Common": {
     "home": "Home",
@@ -169,6 +169,7 @@
     "breadcrumbHome": "Home",
     "breadcrumbContact": "Contact",
     "title": "Your tailor-made journey starts here",
+    "formIntro": "Fill in the form below and we will get back to you shortly. Our team replies within 24 hours.",
     "firstNamePlaceholder": "Your first name",
     "lastNamePlaceholder": "Your last name",
     "intro": "Every journey begins with a conversation. Tell us what you have in mind and our Windhoek-based experts will guide you.",
@@ -177,8 +178,6 @@
     "yourRequest": "Your request",
     "namibia": "Namibia",
     "zambia": "Zambia",
-    "uganda": "Uganda",
-    "formIntro": "Fill in the form below and we will get back to you shortly. Our team replies within 24 hours.",
     "directTitle": "Contact us directly",
     "available": "Available 7 days a week",
     "whyTrust": "Why travel with us?",
@@ -220,10 +219,9 @@
     "trustFree": "100% free quote, with no obligation",
     "trustFreeDetail": "No administration fees",
     "trustDestinations": "Experts in 6 African destinations",
-    "trustDestinationsDetail": "Namibia, Botswana, Zimbabwe, Zambia, Uganda and Mozambique",
+    "trustDestinationsDetail": "Namibia, Botswana, Rwanda, Zimbabwe, Zambia and Mozambique",
     "trustRating": "Rated 5/5 by our clients",
-    "trustRatingDetail": "Tailor-made itineraries",
-    "trustPayment": "Secure payments and tailor-made itineraries"
+    "trustRatingDetail": "Tailor-made itineraries"
   },
   "Quote": {
     "metaTitle": "Request a quote | Suntrail Tours & Safaris",
@@ -235,9 +233,6 @@
     "preferences": "3. Preferences & message",
     "firstName": "First name",
     "lastName": "Last name",
-    "formIntro": "Fill in the form below to receive a tailor-made travel proposal shaped around your interests and budget. Our experts will reply within 24 hours with a personalised proposal.",
-    "firstNamePlaceholder": "Your first name",
-    "lastNamePlaceholder": "Your last name",
     "email": "Email address",
     "phone": "Telephone / WhatsApp",
     "country": "Country of residence",
@@ -292,7 +287,7 @@
     "destinationOptions": [
       "Namibia",
       "Botswana",
-      "Uganda",
+      "Rwanda",
       "Zimbabwe",
       "Zambia",
       "Mozambique"
@@ -2717,205 +2712,704 @@
       "finalTitle": "Ready to discover Mozambique differently?",
       "finalText": "Share your plans and let us create a tailor-made journey through Mozambique, balancing wildlife, tropical beaches, comfort and authentic local experiences. Our team will be in touch within 24 hours."
     },
-    "uganda": {
-      "metaTitle": "Uganda safaris, gorilla trekking & birding | Suntrail",
-      "metaDescription": "Tailor-made journeys in Uganda: mountain gorillas in Bwindi, chimpanzees in Kibale, the Nile at Murchison Falls and the shoebill at Mabamba.",
-      "heroPlace": "East Africa",
-      "heroTitle": "Uganda",
-      "heroText": "Mountain gorillas in Bwindi, chimpanzees in Kibale, the Nile forcing its way through Murchison Falls, and more than a thousand bird species. Uganda adds forest and primates to a Southern Africa safari.",
-      "heroAlt": "Mountain gorilla in dense forest",
-      "primary": "Plan my Uganda trip",
-      "secondary": "See our tours",
-      "facts": [
+    "rwanda": {
+      "metaTitle": "Rwanda safaris & tailor-made journeys | Suntrail",
+      "metaDescription": "Discover Rwanda’s mountain gorillas, Volcanoes National Park, Akagera, Nyungwe Forest and Lake Kivu on a tailor-made journey.",
+      "heroTitle": "Rwanda",
+      "heroText": "From the misty forests of Volcanoes National Park to Akagera’s savannahs, Nyungwe’s ancient rainforest and the shores of Lake Kivu, Rwanda has reimagined conservation in Africa.",
+      "info": [
         {
           "label": "Area",
-          "value": "241,038 km²"
+          "value": "26,338 km²"
         },
         {
-          "label": "Capital",
-          "value": "Kampala"
+          "label": "Population",
+          "value": "About 14 million"
         },
         {
-          "label": "Arrival airport",
-          "value": "Entebbe (EBB)"
+          "label": "Iconic wildlife",
+          "value": "Mountain gorilla"
         },
         {
-          "label": "Time zone",
-          "value": "EAT, GMT+3"
+          "label": "Protected land",
+          "value": "About 10%"
         }
       ],
-      "whyTitle": "Why go to Uganda",
-      "whyLead": "A compact country where a forest trek, a savannah game drive and a boat on the Nile fit in the same journey.",
+      "introEyebrow": "The land of a thousand hills",
+      "introTitle": "A nation reborn in the service of nature",
+      "introParagraphs": [
+        "Rwanda has transformed tragedy into renewal. In three decades it has become one of Africa’s safest and best-managed destinations, with an ambitious approach to conservation. Its volcanic forests shelter around half of the world’s remaining mountain gorillas, offering one of the continent’s most powerful wildlife encounters.",
+        "Beyond gorilla trekking, Rwanda has restored Akagera, once devastated, into a national park where lions and rhinos now roam again. Its capital, Kigali, is also one of Africa’s cleanest, safest and most welcoming cities."
+      ],
+      "introQuote": "Meeting a mountain gorilla just metres away in the misty forest of Volcanoes National Park is an experience that can change how we understand our relationship with other primates.",
+      "whyEyebrow": "Why choose Rwanda",
+      "whyTitle": "4 reasons to fall in love",
+      "whyIntro": "A small country with great ambition, Rwanda is redefining what conservation travel can achieve. Here is what makes it special.",
       "reasons": [
         {
-          "title": "About half of the world's mountain gorillas",
-          "text": "Bwindi Impenetrable National Park, a UNESCO World Heritage site, shelters roughly half of the remaining mountain gorillas. You spend one hour with a habituated family, in a group of no more than eight visitors."
+          "title": "Face to face with mountain gorillas",
+          "text": "Around half of the world’s remaining mountain gorillas live in the Virunga Massif, shared by Rwanda, Uganda and the Democratic Republic of the Congo. Volcanoes National Park offers carefully guided, unforgettable encounters."
         },
         {
-          "title": "Chimpanzees in Kibale",
-          "text": "Kibale National Park holds thirteen primate species and one of East Africa's largest chimpanzee populations. Tracking leaves from Kanyanchu morning and afternoon."
+          "title": "Akagera: the return of great predators",
+          "text": "Through a partnership between Rwanda and African Parks, lions returned to Akagera in 2015 and black rhinos in 2017, making it one of Africa’s notable restoration stories."
         },
         {
-          "title": "Savannah and water",
-          "text": "In Queen Elizabeth National Park, boats on the Kazinga Channel pass hippos, buffalo and elephants, and the Ishasha sector is known for lions that rest in fig trees."
+          "title": "Kigali, a remarkable African gateway",
+          "text": "Clean, safe, well connected and home to a growing food and culture scene, Kigali deserves a stay of its own, not just a stop before gorilla trekking."
         },
         {
-          "title": "A birding country",
-          "text": "More than 1,000 species are recorded in Uganda, from the shoebill in papyrus swamps to the Albertine Rift endemics of Bwindi's montane forest."
+          "title": "Lake Kivu, another side of Rwanda",
+          "text": "In the west, Lake Kivu offers a mountain-and-lakeside counterpoint to safari, with fishing villages, terraced hills, scenic roads and views towards the Virunga volcanoes."
         }
       ],
-      "placesTitle": "Places we build Uganda trips around",
-      "placesLead": "Most journeys follow a loop from Entebbe through the west of the country.",
-      "places": [
+      "sitesIntro": "From the misty Virunga forests to eastern Rwanda’s savannahs, discover the places that shape a journey through Rwanda.",
+      "sites": [
         {
-          "title": "Bwindi Impenetrable National Park",
-          "tag": "Gorilla trekking",
-          "text": "Steep, misty rainforest in the south-west. Treks start from four sectors: Buhoma, Ruhija, Rushaga and Nkuringo. Expect between one and six hours on foot before you reach the gorillas."
+          "title": "Volcanoes National Park",
+          "badge": "Mountain gorillas",
+          "location": "North · Virunga Mountains"
         },
         {
-          "title": "Kibale National Park",
-          "tag": "Chimpanzees",
-          "text": "Tropical forest near Fort Portal. Besides chimpanzee tracking, the Bigodi wetland walk next door is excellent for monkeys and birds."
+          "title": "Akagera National Park",
+          "badge": "Big Five safari",
+          "location": "East · Tanzania border"
         },
         {
-          "title": "Queen Elizabeth National Park",
-          "tag": "Classic safari",
-          "text": "Open savannah between Lake Edward and Lake George, with crater lakes, the Kazinga Channel boat trip and the tree-climbing lions of Ishasha."
+          "title": "Nyungwe Forest",
+          "badge": "Primates",
+          "location": "Southwest Rwanda"
         },
         {
-          "title": "Murchison Falls National Park",
-          "tag": "The Nile",
-          "text": "Uganda's largest park. The Nile squeezes through a gap about seven metres wide and drops 43 metres. Game drives on the north bank, boat trips to the foot of the falls."
+          "title": "Lake Kivu",
+          "badge": "Relaxation",
+          "location": "West · DR Congo border"
         },
         {
-          "title": "Lake Bunyonyi",
-          "tag": "Rest days",
-          "text": "A quiet highland lake dotted with 29 islands, close to Bwindi. A good place to recover after the trek, by canoe or on foot."
+          "title": "Kigali",
+          "badge": "Modern capital",
+          "location": "Central Rwanda"
         },
         {
-          "title": "Mabamba Swamp",
-          "tag": "Shoebill",
-          "text": "A Ramsar wetland on Lake Victoria, less than an hour from Entebbe. Local guides pole wooden canoes through the papyrus in search of the shoebill."
+          "title": "Lakes Burera & Ruhondo",
+          "badge": "Volcanic scenery",
+          "location": "North · Virunga region"
         }
       ],
-      "birdsTitle": "Birds of Uganda",
-      "birdsLead": "Uganda sits where East African savannah meets Central African rainforest, which is why its bird list is so long for a country this size.",
-      "birds": [
+      "signatureTitle": "What only Rwanda can offer",
+      "signatureIntro": "Look a gorilla in the eye, walk above the rainforest canopy or enjoy a Big Five safari in a restored park: experiences that stay with you.",
+      "uniqueness": [
         {
-          "where": "Mabamba Swamp",
-          "what": "Shoebill, papyrus gonolek, African jacana and malachite kingfisher from a canoe."
+          "title": "Gorilla trekking in Volcanoes National Park",
+          "text": "Spend an hour with a gorilla family in its natural habitat. This exceptional encounter directly supports the protection of this iconic species.",
+          "tags": [
+            "Volcanoes National Park",
+            "Year-round"
+          ]
         },
         {
-          "where": "Bwindi",
-          "what": "Albertine Rift endemics such as the African green broadbill, best looked for around Ruhija."
+          "title": "Nyungwe’s canopy walk",
+          "text": "Cross a suspended walkway almost 70 metres above the rainforest for a unique view of the canopy, colobus monkeys and mountain birds.",
+          "tags": [
+            "Nyungwe",
+            "Year-round"
+          ]
         },
         {
-          "where": "Queen Elizabeth",
-          "what": "Over 600 species recorded in the park, with African skimmers and pelicans along the Kazinga Channel."
+          "title": "Big Five safari in Akagera",
+          "text": "Discover Africa’s Big Five in a park that has become a global reference for conservation and wildlife reintroduction.",
+          "tags": [
+            "Akagera",
+            "Year-round"
+          ]
         },
         {
-          "where": "Murchison Falls",
-          "what": "Rock pratincoles at the falls, and a second chance at the shoebill in the Nile delta."
-        },
-        {
-          "where": "Best season",
-          "what": "Birding is good all year. Palearctic migrants are present from November to April."
+          "title": "Sunset over Lake Kivu",
+          "text": "Watch the sun sink behind the hills from the shores of Lake Kivu, with the Nyiragongo volcano on the horizon.",
+          "tags": [
+            "Lake Kivu",
+            "Year-round"
+          ]
         }
       ],
-      "birdsCta": "See birding tours",
-      "seasonsTitle": "When to go",
-      "seasonsLead": "Uganda lies on the equator, so temperatures change little. Rain is what shapes the seasons.",
-      "seasons": [
+      "toursTitle": "Our featured Rwanda tours",
+      "toursIntro": "Journeys built around Rwanda’s diversity: gorillas, chimpanzees, Big Five safaris and lakeside landscapes.",
+      "circuits": [
         {
-          "period": "June to September",
-          "title": "Long dry season",
-          "text": "The most comfortable months for gorilla and chimpanzee trekking. Trails are firmer and wildlife gathers near water. Permits sell out early."
+          "title": "Gorillas & Volcanoes",
+          "badge": "Bestseller",
+          "duration": "5 days",
+          "region": "Kigali · Volcanoes National Park · Lake Kivu",
+          "text": "The essential Rwanda journey: discover Kigali, take two gorilla treks in Volcanoes National Park and unwind on the shores of Lake Kivu."
         },
         {
-          "period": "December to February",
-          "title": "Short dry season",
-          "text": "A second good window for trekking and safaris, and a strong period for birding with migrants present."
+          "title": "Rwanda’s primates",
+          "badge": "Primates",
+          "duration": "8 days",
+          "region": "Volcanoes · Nyungwe · Lake Kivu",
+          "text": "A journey focused on primates, from mountain gorillas and chimpanzees to the canopy walk and golden monkey tracking."
         },
         {
-          "period": "March to May",
-          "title": "Long rains",
-          "text": "Trails are muddy and treks are harder, but the forest is at its greenest and some lodges lower their rates."
+          "title": "Grand Rwanda journey",
+          "badge": "Complete",
+          "duration": "10 days",
+          "region": "Kigali · Volcanoes · Nyungwe · Akagera · Lake Kivu",
+          "text": "Explore every side of Rwanda: gorillas, chimpanzees, Big Five safari, rainforest and lakeside landscapes."
         },
         {
-          "period": "October to November",
-          "title": "Short rains",
-          "text": "Showers alternate with clear spells. Fewer visitors, and good light for photography."
+          "title": "Rwanda & Uganda",
+          "badge": "Combination",
+          "duration": "12 days",
+          "region": "Volcanoes · Bwindi · Queen Elizabeth",
+          "text": "Connect gorilla trekking in the Virungas with Bwindi, then continue to Queen Elizabeth National Park for safari."
         }
       ],
-      "beforeTitle": "Before you go",
-      "beforeLead": "Rules and fees change. Your Suntrail adviser confirms the current ones for your nationality when you book.",
-      "before": [
+      "perPerson": "per person",
+      "ctaOneTitle": "Your Rwanda journey starts here",
+      "ctaOneText": "From gorilla trekking in Volcanoes National Park and chimpanzees in Nyungwe to safari in Akagera and time on Lake Kivu, we shape a thoughtful itinerary around your pace.",
+      "beforeGoTitle": "Rwanda entry requirements",
+      "beforeGoIntro": "Practical information to help you prepare for your trip.",
+      "entryConditions": [
         {
-          "title": "Visa",
-          "text": "Uganda issues an e-visa that you apply for online before travelling. The East Africa Tourist Visa covers Uganda, Kenya and Rwanda on one visa. Your passport should be valid for six months after arrival."
+          "title": "Passport & visa",
+          "text": "Visa requirements depend on nationality. Many travellers can obtain a visa on arrival or apply online through Rwanda’s official Irembo portal. Check current rules before travel and ensure your passport meets validity requirements."
         },
         {
-          "title": "Health",
-          "text": "A yellow fever vaccination certificate is required on entry. Malaria is present, so ask your doctor about prophylaxis. You cannot trek to gorillas or chimpanzees if you have a cold or flu symptoms."
+          "title": "Health & vaccinations",
+          "text": "Yellow fever proof may be required after travel through an endemic country. Ask a travel-health professional about recommended vaccines and malaria prevention for your itinerary. Gorilla trekking is not allowed when you have flu-like symptoms."
         },
         {
-          "title": "Gorilla and chimpanzee permits",
-          "text": "Permits are issued by the Uganda Wildlife Authority, are limited per day and must be booked months ahead in the dry seasons. The minimum age for gorilla trekking is 15. We book permits as part of your itinerary."
+          "title": "Travel insurance",
+          "text": "Comprehensive travel insurance is recommended. Check cover for high-altitude gorilla trekking, Nyungwe’s canopy walk and safari activities."
         },
         {
-          "title": "Money",
-          "text": "The currency is the Ugandan shilling (UGX). US dollars are widely accepted in lodges; bring recent notes in good condition. Cards work in the main towns and larger lodges."
+          "title": "Currency & budget",
+          "text": "The local currency is the Rwandan franc (RWF). US dollars and euros may be accepted at some lodges. Gorilla permits are a separate major cost and should be arranged well in advance."
         },
         {
           "title": "Getting around",
-          "text": "Uganda drives on the left. Road journeys between parks are long, typically four to eight hours, so we plan them with a driver-guide in a 4x4. Light aircraft link Entebbe with Bwindi, Queen Elizabeth and Murchison Falls."
-        }
-      ],
-      "toursTitle": "Sample Uganda itineraries",
-      "toursLead": "Starting points that we adapt to your dates and budget. Prices depend on season, lodges and permits, so each is quoted individually.",
-      "tours": [
-        {
-          "title": "Gorillas and chimpanzees",
-          "duration": "8 days",
-          "route": "Entebbe · Kibale · Queen Elizabeth · Bwindi",
-          "text": "The essential primate loop: chimpanzee tracking in Kibale, a boat on the Kazinga Channel, then gorilla trekking in Bwindi."
+          "text": "Traffic drives on the right. Road journeys connect Kigali with Volcanoes, Nyungwe and Akagera; a 4x4 is useful but not always essential. Helicopter transfers are available for some high-end stays."
         },
         {
-          "title": "Uganda in full",
-          "duration": "12 days",
-          "route": "Entebbe · Murchison Falls · Kibale · Queen Elizabeth · Bwindi · Lake Bunyonyi",
-          "text": "Adds the Nile at Murchison Falls and rest days on Lake Bunyonyi to the primate loop."
-        },
-        {
-          "title": "Birding Uganda",
-          "duration": "10 days",
-          "route": "Mabamba · Kibale · Queen Elizabeth · Bwindi (Ruhija)",
-          "text": "Built around the shoebill, forest specials and Albertine Rift endemics, with a gorilla trek for those who want it."
+          "title": "Best time to visit",
+          "text": "Gorilla trekking is possible year-round. The drier periods from June to September and December to February generally offer firmer trails. Book permits well ahead, especially in peak season."
         }
       ],
-      "onRequest": "Price on request",
-      "faqTitle": "Uganda questions",
+      "lodgesTitle": "Our favourite lodges and camps",
+      "lodgesIntro": "From Kigali to the Volcanoes, Nyungwe and Akagera, discover a selection of stays for each stage of your Rwanda journey.",
+      "seasonTitle": "When to visit Rwanda",
+      "seasonIntro": "Rwanda can be visited throughout the year. Drier periods generally make trekking and safari activities easier.",
+      "geography": "Geography",
+      "whereTitle": "Where is Rwanda?",
+      "geographyParagraphs": [
+        "Known as the “land of a thousand hills”, Rwanda is a landlocked country in East Africa. It borders Uganda to the north, Tanzania to the east, Burundi to the south and the Democratic Republic of the Congo to the west. Its highland terrain includes volcanic mountains, rainforest and the shores of Lake Kivu.",
+        "Rwanda’s compact size makes it possible to travel between very different landscapes in a few hours. Volcanoes National Park lies in the northwest, Nyungwe Forest in the southwest and Akagera along the eastern border."
+      ],
+      "geographyStats": [
+        {
+          "label": "Capital",
+          "value": "Kigali"
+        },
+        {
+          "label": "Area",
+          "value": "26,338 km²"
+        },
+        {
+          "label": "Time zone",
+          "value": "CAT (GMT+2)"
+        },
+        {
+          "label": "Flight from Paris",
+          "value": "About 10–12 hours"
+        },
+        {
+          "label": "Status",
+          "value": "Landlocked"
+        },
+        {
+          "label": "Borders",
+          "value": "4 neighbouring countries"
+        }
+      ],
+      "mapAlt": "Map of Rwanda",
+      "bordersTitle": "Borders",
+      "borders": [
+        {
+          "name": "Uganda",
+          "detail": "North"
+        },
+        {
+          "name": "Tanzania",
+          "detail": "East"
+        },
+        {
+          "name": "Burundi",
+          "detail": "South"
+        },
+        {
+          "name": "DR Congo",
+          "detail": "West"
+        }
+      ],
+      "safetyLabel": "Safety",
+      "safetyTitle": "A well-organised destination",
+      "safetyText": "Rwanda is known for its cleanliness and well-managed tourism. Conditions and activity requirements vary, so follow guide instructions and current local advice throughout your journey.",
+      "faqImageAlt": "Mountain gorillas in Rwanda",
       "faqs": [
         {
-          "q": "How hard is gorilla trekking?",
-          "a": "It depends on where the gorilla family is that day. Treks last from one to six hours on steep, sometimes muddy trails at altitude. Reasonable fitness is enough: guides set the pace, and porters can be hired at the trailhead to carry your bag and lend a hand."
+          "question": "Is Rwanda a safe country to visit?",
+          "answer": "Rwanda is widely regarded as a well-organised destination for visitors, with good tourism infrastructure. As with any trip, follow local guidance and check current official travel advice before departure."
         },
         {
-          "q": "Can I combine Uganda with Namibia or Botswana?",
-          "a": "Yes. Uganda works well as the first or last chapter of a longer journey. There is no direct flight from Windhoek to Entebbe, so we route you through a regional hub such as Johannesburg, Addis Ababa or Nairobi and plan the timings for you."
+          "question": "Can Rwanda be combined with other countries?",
+          "answer": "Yes. Popular combinations include Uganda for gorilla trekking in Bwindi, Tanzania for a safari in the Serengeti, or Kenya for the Masai Mara. Routing and entry requirements should be planned for each country."
         },
         {
-          "q": "How far ahead should I book?",
-          "a": "For June to September and December to February, book six months or more ahead, because gorilla permits for a given day are limited. Outside those months there is more flexibility."
+          "question": "How difficult is gorilla trekking?",
+          "answer": "Difficulty depends on where the gorilla family is located. Treks can last from one to several hours on steep, uneven forest trails. A reasonable level of fitness is helpful; guides set the pace and provide instructions."
         }
       ],
-      "closeTitle": "Start planning Uganda",
-      "closeText": "Tell us when you want to travel and whether gorillas, chimpanzees or birds matter most to you. We will send a first itinerary within 24 hours."
+      "seasons": [
+        {
+          "period": "December — February",
+          "title": "Short dry season",
+          "text": "Trails are often drier, making gorilla and chimpanzee treks more comfortable. Landscapes remain green and conditions are good for exploring the country.",
+          "tags": [
+            "Gorilla trekking",
+            "Safari",
+            "Hiking"
+          ]
+        },
+        {
+          "period": "March — May",
+          "title": "Long rainy season",
+          "text": "Forests are especially lush and scenery is beautiful. Trails can be muddy, making treks more physically demanding.",
+          "tags": [
+            "Lush nature",
+            "Lower-season rates"
+          ]
+        },
+        {
+          "period": "June — September",
+          "title": "Long dry season",
+          "text": "A popular time to visit Rwanda. Trails are generally firmer, and Akagera safaris can offer excellent wildlife viewing.",
+          "tags": [
+            "Gorilla trekking",
+            "Big Five safari",
+            "Canopy walk"
+          ],
+          "featured": true
+        },
+        {
+          "period": "October — November",
+          "title": "Short rainy season",
+          "text": "Rain showers are often brief, with sunny spells in between. This can be a rewarding time for photography and birdwatching.",
+          "tags": [
+            "Photography",
+            "Birdwatching"
+          ]
+        }
+      ],
+      "profiles": [
+        {
+          "rain": "Low",
+          "humidity": "Moderate",
+          "crowd": "High",
+          "ratingLabel": "Excellent",
+          "weatherLabel": "Short dry season",
+          "highlights": [
+            "Gorilla trekking",
+            "Safari",
+            "Hiking"
+          ]
+        },
+        {
+          "rain": "Heavy",
+          "humidity": "High",
+          "crowd": "Low",
+          "ratingLabel": "Best seasonal rates",
+          "weatherLabel": "Long rainy season",
+          "highlights": [
+            "Lush nature",
+            "Lower-season rates"
+          ]
+        },
+        {
+          "rain": "Very low",
+          "humidity": "Low",
+          "crowd": "High",
+          "ratingLabel": "Ideal conditions",
+          "weatherLabel": "Long dry season",
+          "highlights": [
+            "Gorilla trekking",
+            "Big Five safari",
+            "Canopy walk"
+          ]
+        },
+        {
+          "rain": "Moderate",
+          "humidity": "Rising",
+          "crowd": "Moderate",
+          "ratingLabel": "Lush landscapes",
+          "weatherLabel": "Short rainy season",
+          "highlights": [
+            "Photography",
+            "Birdwatching"
+          ]
+        }
+      ],
+      "camps": [
+        {
+          "category": "Urban boutique hotel",
+          "location": "Kigali · Nyarutarama",
+          "text": "An elegant, responsible Kigali retreat, ideal for recovering after an international flight or ending a Rwanda journey. Calm suites, thoughtful dining and a pool create an intimate atmosphere.",
+          "awards": [
+            "Boutique hotel",
+            "Kigali stay"
+          ],
+          "features": [
+            "Pool",
+            "Restaurant",
+            "Wellness"
+          ]
+        },
+        {
+          "category": "Iconic gorilla lodge",
+          "location": "Volcanoes National Park · Lakes Burera & Ruhondo",
+          "text": "Set above the lakes with views of the volcanoes, Virunga Lodge is a spectacular base for gorilla trekking, with panoramic scenery and a distinctly Rwandan feel.",
+          "awards": [
+            "Volcano views",
+            "Gorilla trekking"
+          ],
+          "features": [
+            "Gorillas",
+            "Lake views",
+            "Spa"
+          ]
+        },
+        {
+          "category": "Mountain lodge",
+          "location": "Volcanoes National Park · Kinigi",
+          "text": "A comfortable, practical option near the gorilla trekking headquarters, with cottages and gardens for a welcoming base close to the park.",
+          "awards": [
+            "Near the park",
+            "Comfortable stay"
+          ],
+          "features": [
+            "Cottages",
+            "Gorilla trekking",
+            "Gardens"
+          ]
+        },
+        {
+          "category": "Luxury forest lodge",
+          "location": "Nyungwe · Gisakura Tea Estate",
+          "text": "Set beside Nyungwe Forest among tea plantations, this high-end lodge provides access to chimpanzee treks, the canopy walk and forest trails.",
+          "awards": [
+            "Nyungwe Forest",
+            "Primates"
+          ],
+          "features": [
+            "Chimpanzees",
+            "Canopy walk",
+            "Spa"
+          ]
+        },
+        {
+          "category": "Exclusive safari camp",
+          "location": "Akagera · Northern park",
+          "text": "An intimate camp in wild northern Akagera, with 4x4 and boat safaris and chances to see lions, rhinos and wetland birds.",
+          "awards": [
+            "Big Five safari",
+            "Conservation"
+          ],
+          "features": [
+            "Big Five",
+            "Boat",
+            "Birdwatching"
+          ]
+        },
+        {
+          "category": "Eco-safari tented lodge",
+          "location": "Akagera · Lake Ihema",
+          "text": "On the edge of Lake Ihema, this tented lodge offers a gentle, immersive safari with hippos, birdlife and boat trips in the heart of Akagera.",
+          "awards": [
+            "Lake Ihema",
+            "Eco-lodge"
+          ],
+          "features": [
+            "Tented rooms",
+            "Boat safari",
+            "Lake wildlife"
+          ]
+        }
+      ],
+      "lodgeTabs": [
+        "All lodges",
+        "Volcanoes & Nyungwe",
+        "Akagera",
+        "Kigali"
+      ],
+      "bannerImageAlt": "Volcanic landscapes and forests in Rwanda",
+      "finalTitle": "Ready to discover Rwanda differently?",
+      "finalText": "Share your plans and let us create a tailor-made journey in Rwanda, combining wildlife, gorilla trekking, comfort and authentic local experiences. Our team will be in touch within 24 hours."
+    },
+    "uganda": {
+      "flagship": {
+        "title": "21-day Uganda birding and nature photography safari",
+        "lead": "A journey through Uganda’s forests, wetlands, mountains and savannah, from the Shoebill to mountain gorillas and the remote wilderness of Kidepo Valley.",
+        "imageAlt": "The Nile at Murchison Falls, Uganda",
+        "meta": [
+          "21 days / 20 nights",
+          "Guided safari",
+          "Birding",
+          "Nature photography",
+          "Wildlife"
+        ],
+        "intro": [
+          "This specialist journey is designed for birdwatchers, wildlife photographers and nature enthusiasts who want to explore Uganda’s extraordinary biodiversity.",
+          "It covers the country’s most celebrated birding sites: Mabamba Wetland, Mgahinga, Bwindi Impenetrable Forest, Kibale, Budongo, Queen Elizabeth, Murchison Falls and Kidepo Valley. Along the way, search for the Shoebill, Green-breasted Pitta, Grauer’s Broadbill and Rwenzori Turaco, with the chance to trek to mountain gorillas and track chimpanzees."
+        ],
+        "highlightsTitle": "Safari highlights",
+        "highlights": [
+          "Search for the prehistoric-looking Shoebill at Mabamba Wetland",
+          "Albertine Rift endemics in Mgahinga and Bwindi",
+          "Mountain gorilla trekking in Bwindi Impenetrable Forest",
+          "The elusive Green-breasted Pitta in Kibale Forest",
+          "The famous Royal Mile in Budongo Forest",
+          "Boat safaris on Lake Mburo, the Kazinga Channel and the Victoria Nile",
+          "Murchison Falls, where the Nile drops through a narrow gorge",
+          "Dry-country birds and big game in remote Kidepo Valley"
+        ],
+        "speciesTitle": "Target bird species",
+        "species": [
+          "Shoebill",
+          "Green-breasted Pitta",
+          "Grauer’s Broadbill",
+          "Grauer’s Swamp Warbler",
+          "Rwenzori Turaco",
+          "Regal Sunbird",
+          "Rwenzori Batis",
+          "Handsome Francolin",
+          "Nahan’s Francolin",
+          "African Finfoot",
+          "African Skimmer",
+          "Blue-throated Roller",
+          "Abyssinian Ground Hornbill",
+          "Secretary Bird",
+          "Clapperton’s Spurfowl"
+        ],
+        "speciesNote": "Sightings depend on season, weather, habitat conditions and bird activity.",
+        "wildlifeTitle": "Wildlife you may encounter",
+        "wildlife": [
+          "Mountain gorillas",
+          "Chimpanzees",
+          "Golden monkeys",
+          "African elephants",
+          "Lions",
+          "Leopards",
+          "Rothschild’s giraffes",
+          "African buffalo",
+          "Uganda kob",
+          "Hippopotamuses",
+          "Uganda red colobus"
+        ],
+        "itineraryTitle": "Day by day",
+        "itineraryLead": "Open a day to read the programme and where you stay.",
+        "stayLabel": "Overnight:",
+        "days": [
+          {
+            "day": "Day 1",
+            "title": "Arrival in Entebbe",
+            "text": "Arrive at Entebbe International Airport, where you will be welcomed and transferred to your accommodation. Depending on arrival time, enjoy an introduction to Uganda's birdlife around Entebbe Botanical Gardens.",
+            "stay": "Jet Villas"
+          },
+          {
+            "day": "Day 2",
+            "title": "Mabamba Wetland and Lake Mburo National Park",
+            "text": "Begin with an early excursion to Mabamba Wetland, a Ramsar site and Important Bird Area. Explore the papyrus channels by boat in search of the famous Shoebill, alongside kingfishers, bee-eaters, jacanas and other wetland specialists. Continue towards Lake Mburo National Park, stopping for birding along the way and at the Equator.",
+            "stay": "Rwakobo Rock"
+          },
+          {
+            "day": "Day 3",
+            "title": "Lake Mburo to Mgahinga Gorilla National Park",
+            "text": "Enjoy a morning boat excursion on Lake Mburo, looking for African Finfoot, African Fish-Eagle and other waterbirds. Continue towards the south-western highlands, with birding stops as the landscape changes towards the Albertine Rift.",
+            "stay": "Travellers Rest, Kisoro"
+          },
+          {
+            "day": "Day 4",
+            "title": "Golden monkey tracking and birding in Mgahinga",
+            "text": "Explore the montane forests and bamboo of Mgahinga Gorilla National Park. Search for Rwenzori Turaco, Regal Sunbird, Rwenzori Batis and other Albertine Rift endemics. Golden monkey tracking adds another remarkable wildlife experience.",
+            "stay": "Travellers Rest, Kisoro"
+          },
+          {
+            "day": "Day 5",
+            "title": "Mgahinga to Ruhija, Bwindi",
+            "text": "Travel through the highlands towards Ruhija, with birding stops in Echuya Forest and other suitable habitats. Search for forest specialists including Strange Weaver, Albertine Sooty Boubou and other restricted-range species.",
+            "stay": "Broadbill Forest Camp"
+          },
+          {
+            "day": "Day 6",
+            "title": "Bwindi birding and mountain gorilla trekking",
+            "text": "Experience one of Africa's most memorable wildlife encounters with a mountain gorilla trek in Bwindi Impenetrable Forest. Guests who prefer to concentrate on birding can take additional forest walks in search of Albertine Rift endemics and other forest specialists.",
+            "stay": "Broadbill Forest Camp"
+          },
+          {
+            "day": "Day 7",
+            "title": "Ruhija to Buhoma",
+            "text": "Transfer to the Buhoma sector of Bwindi, with birding stops along the forested landscapes and the Neck area. Search for Mountain Wagtail, Cassin's Flycatcher, Black Bee-eater and a variety of forest birds.",
+            "stay": "Buhoma Community Rest Camp"
+          },
+          {
+            "day": "Day 8",
+            "title": "Buhoma forest birding and Queen Elizabeth National Park",
+            "text": "Enjoy a morning on the Buhoma forest trails before travelling towards Queen Elizabeth National Park through the Ishasha region. As the habitat changes, look for savannah birds and wildlife; Ishasha also offers chances to see elephants, lions and other mammals.",
+            "stay": "Bush Lodge"
+          },
+          {
+            "day": "Day 9",
+            "title": "Queen Elizabeth National Park and the Kazinga Channel",
+            "text": "Explore the open grasslands and woodland of Queen Elizabeth National Park in search of larks, lapwings, raptors and other savannah species. In the afternoon, a boat excursion on the Kazinga Channel brings waterbirds, hippos and other wildlife: look for African Skimmers, pelicans, storks, terns and shorebirds.",
+            "stay": "Bush Lodge"
+          },
+          {
+            "day": "Day 10",
+            "title": "Queen Elizabeth to Kibale Forest",
+            "text": "Travel through the landscapes of western Uganda towards Kibale Forest, with chances to see Uganda Red Colobus, L'Hoest's Monkey and other primates. An afternoon chimpanzee tracking experience introduces you to one of Uganda's most fascinating primates.",
+            "stay": "Guereza Canopy Lodge"
+          },
+          {
+            "day": "Day 11",
+            "title": "Birding in Kibale Forest",
+            "text": "Spend the day in Kibale, a tropical rainforest renowned for its biodiversity and primates. An early start gives a chance to search for the elusive Green-breasted Pitta. Other targets include Great Blue Turaco, Blue-breasted Kingfisher and African Wood-Owl.",
+            "stay": "Guereza Canopy Lodge"
+          },
+          {
+            "day": "Day 12",
+            "title": "Kibale to Masindi",
+            "text": "Travel towards Masindi, exploring wetland and woodland habitats along the way and adding species to your Uganda list.",
+            "stay": "Masindi Hotel"
+          },
+          {
+            "day": "Day 13",
+            "title": "Budongo Forest and the Royal Mile",
+            "text": "Discover the famous Royal Mile in Budongo Forest, one of Uganda's celebrated forest birding locations. Walk beneath the canopy in search of Blue-throated Roller, White-thighed Hornbill, Nahan's Francolin, Chocolate-backed Kingfisher and other forest specialists.",
+            "stay": "Masindi Hotel"
+          },
+          {
+            "day": "Day 14",
+            "title": "Masindi to Murchison Falls National Park",
+            "text": "Continue into Murchison Falls, Uganda's largest national park. Explore habitats that change from woodland to open savannah, with chances to photograph birds of prey, bee-eaters and starlings.",
+            "stay": "Fort Murchison"
+          },
+          {
+            "day": "Day 15",
+            "title": "Murchison Falls: birding, wildlife and boat safari",
+            "text": "Explore the northern savannah in search of Denham's Bustard, Abyssinian Ground Hornbill, Northern Carmine Bee-eater, White-headed Vulture and large mammals. Later, take a boat along the Victoria Nile towards the base of Murchison Falls.",
+            "stay": "Fort Murchison"
+          },
+          {
+            "day": "Day 16",
+            "title": "Further exploration of Murchison Falls",
+            "text": "A further day of birding and wildlife photography in the Murchison Falls region, returning to habitats and species missed earlier in the visit.",
+            "stay": "Fort Murchison"
+          },
+          {
+            "day": "Day 17",
+            "title": "Journey to Kidepo Valley National Park",
+            "text": "Travel north-east through the landscapes of Karamoja towards Kidepo Valley. The scenery changes to rugged mountains, rocky outcrops and dry savannah: a completely different birding environment.",
+            "stay": "Kidepo Savanna Lodge"
+          },
+          {
+            "day": "Days 18–19",
+            "title": "Exploring Kidepo Valley National Park",
+            "text": "Two full days in one of Africa's most remote wilderness areas. Search for Secretary Bird, Common Ostrich, Pygmy Falcon, Fox Kestrel, Kori Bustard, Clapperton's Spurfowl and Abyssinian Ground Hornbill, with outstanding photography of elephants, buffalo, giraffes, lions and leopards.",
+            "stay": "Kidepo Savanna Lodge"
+          },
+          {
+            "day": "Day 20",
+            "title": "Kidepo to Ziwa Rhino Sanctuary",
+            "text": "Begin the return towards central Uganda, breaking the drive with a night at Ziwa Rhino Sanctuary.",
+            "stay": "Ziwa Guest Banda"
+          },
+          {
+            "day": "Day 21",
+            "title": "Transfer to Entebbe and departure",
+            "text": "After breakfast, transfer to Entebbe International Airport for your onward flight.",
+            "stay": ""
+          }
+        ],
+        "detailsTitle": "Safari details",
+        "details": [
+          {
+            "label": "Duration",
+            "value": "21 days / 20 nights"
+          },
+          {
+            "label": "Travel style",
+            "value": "Guided birding and nature photography safari"
+          },
+          {
+            "label": "Transport",
+            "value": "4WD safari Land Cruiser with pop-up roof and sliding windows"
+          },
+          {
+            "label": "Guide",
+            "value": "English-speaking driver-guide"
+          },
+          {
+            "label": "Accommodation",
+            "value": "Selected lodges and safari camps, full board as specified"
+          },
+          {
+            "label": "Group format",
+            "value": "Private departures and small groups"
+          },
+          {
+            "label": "Departure dates",
+            "value": "On request"
+          },
+          {
+            "label": "Price",
+            "value": "On request"
+          }
+        ],
+        "includedTitle": "Included",
+        "included": [
+          "4WD safari Land Cruiser with pop-up roof, and fuel",
+          "English-speaking driver-guide",
+          "Accommodation and meals from arrival to departure, as specified",
+          "National park entrance and conservation fees",
+          "Birding site fees",
+          "Boat and canoe excursions at Mabamba, Lake Mburo, the Kazinga Channel and Murchison Falls",
+          "Drinking water throughout the safari",
+          "Rangers and site guides where required",
+          "Nature walks"
+        ],
+        "excludedTitle": "Not included",
+        "excluded": [
+          "International flights",
+          "Uganda entry and exit visas",
+          "Mountain gorilla trekking permit",
+          "Chimpanzee tracking permit",
+          "Golden monkey trekking permit",
+          "Optional night activities",
+          "Drinks at bars, laundry, telephone calls and personal expenses",
+          "Airport taxes",
+          "Tips and gratuities",
+          "Anything not listed as included"
+        ],
+        "enquireTitle": "Enquire about this safari",
+        "enquireText": "Tell us your preferred dates and group size. We will confirm availability and send a personalised quotation, including the gorilla and chimpanzee permits you want.",
+        "enquireCta": "Enquire about this safari",
+        "eyebrow": "Signature birding safari",
+        "contactCta": "Contact us"
+      }
     }
   },
   "Tours": {
     "metaTitle": "Southern Africa Tours | Suntrail Tours & Safaris",
-    "metaDescription": "Explore tailor-made safari tours in Namibia, Botswana, Zimbabwe, Zambia, Uganda and Mozambique.",
+    "metaDescription": "Explore tailor-made safari tours in Namibia, Botswana, Zimbabwe, Zambia, Mozambique and Rwanda.",
     "allTours": "All tours",
     "tour": "Tour",
     "itinerary": "Itinerary",
@@ -3090,6 +3584,458 @@
           "Helicopter flight over UNESCO-listed Victoria Falls included",
           "Personal arrival welcome and itinerary briefing"
         ]
+      },
+      "ouganda-ornithologie-photo-21-jours": {
+        "title": "Uganda birding & nature photography safari",
+        "desc": "A journey through Uganda’s forests, wetlands, mountains and savannah, from the Shoebill to mountain gorillas and the remote wilderness of Kidepo Valley. This specialist journey is designed for birdwatchers, wildlife photographers and nature enthusiasts who want to explore Uganda’s extraordinary biodiversity.",
+        "excerpt": "21 days in Uganda, from the Shoebill of Mabamba to Bwindi's gorillas and the savannahs of Kidepo Valley.",
+        "category": "Guided tour",
+        "type": "Nature",
+        "departure": "Entebbe",
+        "destination": "Uganda",
+        "price": "On request",
+        "highlights": [
+          "Search for the prehistoric-looking Shoebill at Mabamba Wetland",
+          "Albertine Rift endemics in Mgahinga and Bwindi",
+          "Mountain gorilla trekking in Bwindi Impenetrable Forest",
+          "The elusive Green-breasted Pitta in Kibale Forest",
+          "The famous Royal Mile in Budongo Forest",
+          "Boat safaris on Lake Mburo, the Kazinga Channel and the Victoria Nile",
+          "Murchison Falls, where the Nile drops through a narrow gorge",
+          "Dry-country birds and big game in remote Kidepo Valley"
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "location": "Arrival in Entebbe",
+            "desc": "Arrive at Entebbe International Airport, where you will be welcomed and transferred to your accommodation. Depending on arrival time, enjoy an introduction to Uganda's birdlife around Entebbe Botanical Gardens.",
+            "activities": [
+              "Overnight: Jet Villas"
+            ],
+            "images": []
+          },
+          {
+            "day": 2,
+            "location": "Mabamba Wetland and Lake Mburo National Park",
+            "desc": "Begin with an early excursion to Mabamba Wetland, a Ramsar site and Important Bird Area. Explore the papyrus channels by boat in search of the famous Shoebill, alongside kingfishers, bee-eaters, jacanas and other wetland specialists. Continue towards Lake Mburo National Park, stopping for birding along the way and at the Equator.",
+            "activities": [
+              "Overnight: Rwakobo Rock"
+            ],
+            "images": []
+          },
+          {
+            "day": 3,
+            "location": "Lake Mburo to Mgahinga Gorilla National Park",
+            "desc": "Enjoy a morning boat excursion on Lake Mburo, looking for African Finfoot, African Fish-Eagle and other waterbirds. Continue towards the south-western highlands, with birding stops as the landscape changes towards the Albertine Rift.",
+            "activities": [
+              "Overnight: Travellers Rest, Kisoro"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/lake-bunyonyi.jpg"
+            ]
+          },
+          {
+            "day": 4,
+            "location": "Golden monkey tracking and birding in Mgahinga",
+            "desc": "Explore the montane forests and bamboo of Mgahinga Gorilla National Park. Search for Rwenzori Turaco, Regal Sunbird, Rwenzori Batis and other Albertine Rift endemics. Golden monkey tracking adds another remarkable wildlife experience.",
+            "activities": [
+              "Overnight: Travellers Rest, Kisoro"
+            ],
+            "images": []
+          },
+          {
+            "day": 5,
+            "location": "Mgahinga to Ruhija, Bwindi",
+            "desc": "Travel through the highlands towards Ruhija, with birding stops in Echuya Forest and other suitable habitats. Search for forest specialists including Strange Weaver, Albertine Sooty Boubou and other restricted-range species.",
+            "activities": [
+              "Overnight: Broadbill Forest Camp"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/bwindi.jpg"
+            ]
+          },
+          {
+            "day": 6,
+            "location": "Bwindi birding and mountain gorilla trekking",
+            "desc": "Experience one of Africa's most memorable wildlife encounters with a mountain gorilla trek in Bwindi Impenetrable Forest. Guests who prefer to concentrate on birding can take additional forest walks in search of Albertine Rift endemics and other forest specialists.",
+            "activities": [
+              "Overnight: Broadbill Forest Camp"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/gorillas.jpeg",
+              "/assets/images/destination/ouganda/montain-gorila.jpg",
+              "/assets/images/destination/ouganda/gorille-de-montagne.jpg",
+              "/assets/images/destination/ouganda/bwindi.jpg"
+            ]
+          },
+          {
+            "day": 7,
+            "location": "Ruhija to Buhoma",
+            "desc": "Transfer to the Buhoma sector of Bwindi, with birding stops along the forested landscapes and the Neck area. Search for Mountain Wagtail, Cassin's Flycatcher, Black Bee-eater and a variety of forest birds.",
+            "activities": [
+              "Overnight: Buhoma Community Rest Camp"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/mountain-gorilla-lodge.jpeg",
+              "/assets/images/destination/ouganda/bwindi.jpg"
+            ]
+          },
+          {
+            "day": 8,
+            "location": "Buhoma forest birding and Queen Elizabeth National Park",
+            "desc": "Enjoy a morning on the Buhoma forest trails before travelling towards Queen Elizabeth National Park through the Ishasha region. As the habitat changes, look for savannah birds and wildlife; Ishasha also offers chances to see elephants, lions and other mammals.",
+            "activities": [
+              "Overnight: Bush Lodge"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/queen-elisabeth-park.jpg"
+            ]
+          },
+          {
+            "day": 9,
+            "location": "Queen Elizabeth National Park and the Kazinga Channel",
+            "desc": "Explore the open grasslands and woodland of Queen Elizabeth National Park in search of larks, lapwings, raptors and other savannah species. In the afternoon, a boat excursion on the Kazinga Channel brings waterbirds, hippos and other wildlife: look for African Skimmers, pelicans, storks, terns and shorebirds.",
+            "activities": [
+              "Overnight: Bush Lodge"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/queen-elisabeth-park.jpg",
+              "/assets/images/destination/ouganda/mweya-lodge.avif"
+            ]
+          },
+          {
+            "day": 10,
+            "location": "Queen Elizabeth to Kibale Forest",
+            "desc": "Travel through the landscapes of western Uganda towards Kibale Forest, with chances to see Uganda Red Colobus, L'Hoest's Monkey and other primates. An afternoon chimpanzee tracking experience introduces you to one of Uganda's most fascinating primates.",
+            "activities": [
+              "Overnight: Guereza Canopy Lodge"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/kibale.jpeg"
+            ]
+          },
+          {
+            "day": 11,
+            "location": "Birding in Kibale Forest",
+            "desc": "Spend the day in Kibale, a tropical rainforest renowned for its biodiversity and primates. An early start gives a chance to search for the elusive Green-breasted Pitta. Other targets include Great Blue Turaco, Blue-breasted Kingfisher and African Wood-Owl.",
+            "activities": [
+              "Overnight: Guereza Canopy Lodge"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/kibale.jpeg",
+              "/assets/images/destination/ouganda/gorilla-chimps.jpg"
+            ]
+          },
+          {
+            "day": 12,
+            "location": "Kibale to Masindi",
+            "desc": "Travel towards Masindi, exploring wetland and woodland habitats along the way and adding species to your Uganda list.",
+            "activities": [
+              "Overnight: Masindi Hotel"
+            ],
+            "images": []
+          },
+          {
+            "day": 13,
+            "location": "Budongo Forest and the Royal Mile",
+            "desc": "Discover the famous Royal Mile in Budongo Forest, one of Uganda's celebrated forest birding locations. Walk beneath the canopy in search of Blue-throated Roller, White-thighed Hornbill, Nahan's Francolin, Chocolate-backed Kingfisher and other forest specialists.",
+            "activities": [
+              "Overnight: Masindi Hotel"
+            ],
+            "images": []
+          },
+          {
+            "day": 14,
+            "location": "Masindi to Murchison Falls National Park",
+            "desc": "Continue into Murchison Falls, Uganda's largest national park. Explore habitats that change from woodland to open savannah, with chances to photograph birds of prey, bee-eaters and starlings.",
+            "activities": [
+              "Overnight: Fort Murchison"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/murchison-falls.webp"
+            ]
+          },
+          {
+            "day": 15,
+            "location": "Murchison Falls: birding, wildlife and boat safari",
+            "desc": "Explore the northern savannah in search of Denham's Bustard, Abyssinian Ground Hornbill, Northern Carmine Bee-eater, White-headed Vulture and large mammals. Later, take a boat along the Victoria Nile towards the base of Murchison Falls.",
+            "activities": [
+              "Overnight: Fort Murchison"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/murchison-falls.webp",
+              "/assets/images/destination/ouganda/paraa-safari-lodge.jpg"
+            ]
+          },
+          {
+            "day": 16,
+            "location": "Further exploration of Murchison Falls",
+            "desc": "A further day of birding and wildlife photography in the Murchison Falls region, returning to habitats and species missed earlier in the visit.",
+            "activities": [
+              "Overnight: Fort Murchison"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/murchison-falls.webp"
+            ]
+          },
+          {
+            "day": 17,
+            "location": "Journey to Kidepo Valley National Park",
+            "desc": "Travel north-east through the landscapes of Karamoja towards Kidepo Valley. The scenery changes to rugged mountains, rocky outcrops and dry savannah: a completely different birding environment.",
+            "activities": [
+              "Overnight: Kidepo Savanna Lodge"
+            ],
+            "images": []
+          },
+          {
+            "day": "18-19",
+            "location": "Exploring Kidepo Valley National Park",
+            "desc": "Two full days in one of Africa's most remote wilderness areas. Search for Secretary Bird, Common Ostrich, Pygmy Falcon, Fox Kestrel, Kori Bustard, Clapperton's Spurfowl and Abyssinian Ground Hornbill, with outstanding photography of elephants, buffalo, giraffes, lions and leopards.",
+            "activities": [
+              "Overnight: Kidepo Savanna Lodge"
+            ],
+            "images": []
+          },
+          {
+            "day": 20,
+            "location": "Kidepo to Ziwa Rhino Sanctuary",
+            "desc": "Begin the return towards central Uganda, breaking the drive with a night at Ziwa Rhino Sanctuary.",
+            "activities": [
+              "Overnight: Ziwa Guest Banda"
+            ],
+            "images": []
+          },
+          {
+            "day": 21,
+            "location": "Transfer to Entebbe and departure",
+            "desc": "After breakfast, transfer to Entebbe International Airport for your onward flight.",
+            "activities": [],
+            "images": []
+          }
+        ],
+        "inclus": [
+          "4WD safari Land Cruiser with pop-up roof, and fuel",
+          "English-speaking driver-guide",
+          "Accommodation and meals from arrival to departure, as specified",
+          "National park entrance and conservation fees",
+          "Birding site fees",
+          "Boat and canoe excursions at Mabamba, Lake Mburo, the Kazinga Channel and Murchison Falls",
+          "Drinking water throughout the safari",
+          "Rangers and site guides where required",
+          "Nature walks"
+        ],
+        "exclusions": [
+          "International flights",
+          "Uganda entry and exit visas",
+          "Mountain gorilla trekking permit",
+          "Chimpanzee tracking permit",
+          "Golden monkey trekking permit",
+          "Optional night activities",
+          "Drinks at bars, laundry, telephone calls and personal expenses",
+          "Airport taxes",
+          "Tips and gratuities",
+          "Anything not listed as included"
+        ],
+        "tripFacts": {
+          "transport": "4WD safari Land Cruiser with pop-up roof and sliding windows",
+          "accommodation": "Selected lodges and safari camps",
+          "departureFrom": "Entebbe, Uganda",
+          "bestSeason": "June to September and December to February (dry seasons)",
+          "tourType": "Guided safari, birding and nature photography",
+          "meals": "Full board as specified in the itinerary",
+          "language": "English-speaking driver-guide",
+          "groupSize": "Private departures and small groups"
+        },
+        "donwnloadLink": "/assets/circuits-doc/circuit-ouganda-ornithologie-21-jours-en.pdf"
+      },
+      "ouganda-endemiques-rift-albertin-16-jours": {
+        "title": "Uganda: Albertine Rift endemics birding tour",
+        "desc": "A 16-day birding tour built around the birds of the Albertine Rift: the Shoebill at Mabamba, the montane forests of Mgahinga, Echuya and Bwindi, three days on foot in the Rwenzori Mountains and Semliki Forest on the edge of Central Africa. Optional gorilla trek.",
+        "excerpt": "16 days of birding in Uganda, from Mabamba’s Shoebill to Bwindi’s forests, the Rwenzori Mountains and Semliki.",
+        "category": "Guided tour",
+        "type": "Nature",
+        "departure": "Entebbe",
+        "destination": "Uganda",
+        "price": "On request",
+        "highlights": [
+          "The Shoebill in the papyrus of Mabamba, by community canoe",
+          "Albertine Rift endemics in Mgahinga, Echuya, Ruhija and Bwindi",
+          "Grauer’s Broadbill and Grauer’s Swamp Warbler at Mubwindi Swamp",
+          "Optional mountain gorilla trek in Bwindi",
+          "Three days of birding on foot in the Rwenzori Mountains, up to 3,430 m",
+          "Semliki Forest and its Central African species, including several hornbills",
+          "The tree-climbing lions of the Ishasha sector"
+        ],
+        "itinerary": [
+          {
+            "day": 1,
+            "location": "Arrival in Entebbe",
+            "desc": "Our team meets you at Entebbe International Airport and takes you to your hotel to rest. If time allows, we start birding in the Entebbe Botanical Gardens, where Red-chested, Scarlet-chested, Olive-bellied and Orange-tufted Sunbirds and weavers such as Vieillot’s Black and Golden-backed Weaver make a gentle introduction to Uganda’s birds.",
+            "activities": [
+              "Optional: birding in Entebbe Botanical Gardens"
+            ],
+            "images": []
+          },
+          {
+            "day": 2,
+            "location": "Mabamba Wetland and on to Lake Mburo",
+            "desc": "An early start for Mabamba Wetland, an Important Bird Area, where a community canoe takes us through the papyrus channels in search of the Shoebill. African Jacana, Long-toed Lapwing, Blue-breasted Bee-eater and Papyrus Gonolek are frequent. We then drive on to Lake Mburo National Park, a landscape of rolling hills and lakeshores, watching for Red-faced and Black-collared Barbets on arrival.",
+            "activities": [
+              "Community canoe at Mabamba",
+              "Shoebill search"
+            ],
+            "images": []
+          },
+          {
+            "day": 3,
+            "location": "Lake Mburo, then on to Mgahinga",
+            "desc": "A quiet morning boat trip on Lake Mburo for the secretive African Finfoot, White-backed Night Heron and Red-necked Spurfowl, followed by the drive to Mgahinga Gorilla National Park in Uganda’s far south-west, beneath the Virunga volcanoes.",
+            "activities": [
+              "Birding boat trip on Lake Mburo"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/lake-bunyonyi.jpg"
+            ]
+          },
+          {
+            "day": 4,
+            "location": "Mgahinga Gorilla National Park",
+            "desc": "A day in Mgahinga’s montane forest focused on Albertine Rift endemics: Rwenzori Turaco, Dwarf Honeyguide, Rwenzori Double-collared Sunbird and Archer’s Robin-Chat, whose song carries through the canopy. With luck, Cinnamon Bracken Warbler, Mountain Yellow Warbler and Dusky and Red-faced Crimsonwings show along the trails.",
+            "activities": [
+              "Birding walk in montane forest"
+            ],
+            "images": []
+          },
+          {
+            "day": 5,
+            "location": "Echuya Forest and Ruhija",
+            "desc": "We drive to Ruhija with a long stop in Echuya Forest Reserve, home to more than 150 species, for Regal and Blue-headed Sunbirds, Rwenzori Batis, Doherty’s Bushshrike and, with luck, Handsome Francolin. An easy afternoon walk around Ruhija adds Strange Weaver, Stripe-breasted Tit, Rwenzori and Black-faced Apalises and flocks of Black-billed Turacos.",
+            "activities": [
+              "Birding stop in Echuya Forest",
+              "Walk around Ruhija"
+            ],
+            "images": []
+          },
+          {
+            "day": 6,
+            "location": "Trek to Mubwindi Swamp",
+            "desc": "A trek through Bwindi Impenetrable National Park, a UNESCO World Heritage Site, to Mubwindi Swamp, one of the best places for Grauer’s Broadbill and Grauer’s Swamp Warbler, two of the most wanted Albertine Rift birds. Other targets include Yellow-eyed Black Flycatcher, Grauer’s Warbler, Red-throated Alethe, Lagden’s Bushshrike and Purple-breasted Sunbird.",
+            "activities": [
+              "Forest trek to Mubwindi Swamp"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/bwindi.jpg"
+            ]
+          },
+          {
+            "day": 7,
+            "location": "Optional gorillas, then Buhoma via “the Neck”",
+            "desc": "For those who wish, a mountain gorilla trek follows a briefing at park headquarters; it can take from one to eight hours depending on where the family is. We then bird our way to Buhoma with a stop at “the Neck”, a well-known hotspot for Black Bee-eater, Cassin’s Flycatcher and Mountain Wagtail.",
+            "activities": [
+              "Mountain gorilla trek (optional)",
+              "Birding stop at “the Neck”"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/gorillas.jpeg",
+              "/assets/images/destination/ouganda/montain-gorila.jpg"
+            ]
+          },
+          {
+            "day": 8,
+            "location": "Full day on the Buhoma Main Trail",
+            "desc": "A full day on the Buhoma Main Trail through Bwindi’s varied forest. Greenbuls are a focus, including Shelley’s, Eastern Mountain and Toro Olive, along with Willard’s Sooty Boubou, Purple-breasted Sunbird, Chapin’s Flycatcher and the Kivu and Oberländer’s Ground Thrushes. Raptors such as Rufous-breasted Sparrowhawk and Cassin’s and Ayres’s Hawk-Eagles may pass overhead.",
+            "activities": [
+              "Full day of forest birding"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/bwindi.jpg"
+            ]
+          },
+          {
+            "day": 9,
+            "location": "Through Ishasha to the Rwenzori Mountains",
+            "desc": "We drive to Kasese at the foot of the Rwenzori, the “Mountains of the Moon”, through the Ishasha sector of Queen Elizabeth National Park, famous for its tree-climbing lions. Buffalo, elephant, topi, Uganda kob, Defassa waterbuck and warthog roam the savannah, and the acacia woodland gives plenty of birding stops.",
+            "activities": [
+              "Ishasha sector (tree-climbing lions)"
+            ],
+            "images": [
+              "/assets/images/destination/ouganda/queen-elisabeth-park.jpg"
+            ]
+          },
+          {
+            "day": 10,
+            "location": "Rwenzori trek: up to Nyabitaba",
+            "desc": "Our Rwenzori trek begins through the rainforest of Kyambogho Ridge, with views over the Mubuku Valley. Angola and Guereza colobus and blue monkeys are seen on the way up, and on lucky days the shy L’Hoest’s monkey. Around Nyabitaba Hut, at 2,651 m, we look for Rwenzori Double-collared Sunbird, Rwenzori Turaco, Red-throated Alethe and Abyssinian Ground Thrush.",
+            "activities": [
+              "Mountain trek up to 2,651 m"
+            ],
+            "images": []
+          },
+          {
+            "day": 11,
+            "location": "Rwenzori: Lower Bigo Bog and John Matte Hut",
+            "desc": "The second trekking day climbs towards Lower Bigo Bog and John Matte Hut at 3,430 m, crossing a succession of ecosystems up to the giant heather forest. High-altitude targets include Scarlet-tufted Malachite Sunbird, Brown Woodland Warbler and Rameron Pigeon.",
+            "activities": [
+              "Mountain trek up to 3,430 m"
+            ],
+            "images": []
+          },
+          {
+            "day": 12,
+            "location": "Descent from the Rwenzori",
+            "desc": "A last early-morning session in Bigo Bog, then the descent via Nyabitaba, where sharp eyes sometimes find the Rwenzori three-horned chameleon. For the trek, bring a sleeping bag, mountain boots, warm woollen socks and underwear, a pullover, woollen cap and gloves, warm rain gear, a headlamp, sunhat and sunscreen, a walking stick and personal medication.",
+            "activities": [
+              "Early-morning birding in Bigo Bog"
+            ],
+            "images": []
+          },
+          {
+            "day": 13,
+            "location": "On to Semliki National Park",
+            "desc": "A morning birding walk around the lodge, then the transfer to Semliki National Park after lunch, with binoculars ready for sightings along the way.",
+            "activities": [],
+            "images": []
+          },
+          {
+            "day": "14-15",
+            "location": "Two days in Semliki Forest",
+            "desc": "Two days on the Kirumia Trail and in the forests of Semliki, an extension of the Congo Basin forest, which holds Central African species found nowhere else in East Africa: Congo Serpent Eagle, Lyre-tailed Honeyguide, Black-casqued Wattled, Piping, Red-billed Dwarf and White-crested Hornbills, Nkulengu Rail, Hartlaub’s Duck, Grant’s Bluebill, White-throated Blue Swallow, Swamp Palm Bulbul, Lowland Akalat, Northern Bearded Scrub-Robin, Grey Ground-Thrush and Yellow-throated Nicator.",
+            "activities": [
+              "Kirumia Trail",
+              "Central African specialities"
+            ],
+            "images": []
+          },
+          {
+            "day": 16,
+            "location": "Back to Entebbe",
+            "desc": "We drive back to Kampala and Entebbe, with birding stops for forest-edge species and raptors, in time for your flight home.",
+            "activities": [],
+            "images": []
+          }
+        ],
+        "inclus": [
+          "Welcome at Entebbe International Airport and transfer to your hotel",
+          "English-speaking birding guide throughout",
+          "Community canoe at Mabamba and boat trip on Lake Mburo",
+          "Three-day trek in the Rwenzori Mountains"
+        ],
+        "exclusions": [
+          "Gorilla trekking permit (optional activity)",
+          "International flights",
+          "Visas",
+          "Personal trekking gear (sleeping bag, warm clothing)"
+        ],
+        "tripFacts": {
+          "transport": "4WD safari vehicle with driver-guide",
+          "accommodation": "Eco-lodges and safari camps, mountain huts in the Rwenzori",
+          "departureFrom": "Entebbe, Uganda",
+          "bestSeason": "June to August and December to February (drier trails)",
+          "tourType": "Guided birding tour, Albertine Rift endemics",
+          "meals": "Detailed in your quote",
+          "language": "English-speaking birding guide",
+          "groupSize": "Private or small-group departures"
+        }
       }
     },
     "filterValueTranslations": {
@@ -3617,8 +4563,8 @@
         ]
       },
       {
-        "title": "Ugandan guides",
-        "text": "Specialists in primate behaviour and gorilla-trekking protocols, our Ugandan guides turn time with gorillas into a rich naturalist experience.",
+        "title": "Rwandan guides",
+        "text": "Specialists in primate behaviour and gorilla-trekking protocols, our Rwandan guides turn time with gorillas into a rich naturalist experience.",
         "locations": [
           "Namibia",
           "Botswana",
@@ -3725,172 +4671,5 @@
     "eyebrow": "Suntrail journal",
     "heroTitle": "Blog",
     "featured": "Featured"
-  },
-  "Site": {
-    "nav": {
-      "skip": "Skip to content",
-      "destinations": "Destinations",
-      "allDestinations": "All destinations",
-      "tours": "Tours",
-      "allTours": "All tours",
-      "birdingTours": "Birding tours",
-      "inspiration": "Inspiration",
-      "about": "About",
-      "aboutUs": "About us",
-      "ourAgency": "Our agency",
-      "ourTeam": "Our team",
-      "blog": "Blog",
-      "contact": "Contact",
-      "quote": "Request a quote",
-      "openMenu": "Open menu",
-      "closeMenu": "Close menu",
-      "main": "Main navigation",
-      "mainDestination": "Our home"
-    },
-    "countries": {
-      "namibia": {
-        "name": "Namibia",
-        "note": "Our home, and where most journeys begin: the dunes of Sossusvlei, the waterholes of Etosha and the empty Skeleton Coast.",
-        "short": "Dunes, desert wildlife and wide open roads",
-        "places": [
-          "Sossusvlei",
-          "Etosha",
-          "Damaraland",
-          "Skeleton Coast",
-          "Fish River Canyon"
-        ]
-      },
-      "botswana": {
-        "name": "Botswana",
-        "short": "The Okavango Delta by mokoro, Chobe by boat"
-      },
-      "zimbabwe": {
-        "name": "Zimbabwe",
-        "short": "Victoria Falls, Hwange and the Matobo Hills"
-      },
-      "zambia": {
-        "name": "Zambia",
-        "short": "Walking safaris in South Luangwa"
-      },
-      "uganda": {
-        "name": "Uganda",
-        "short": "Mountain gorillas, chimpanzees and the shoebill"
-      },
-      "mozambique": {
-        "name": "Mozambique",
-        "short": "The Bazaruto islands after the safari"
-      }
-    },
-    "hero": {
-      "place": "Windhoek, Namibia",
-      "title": "Namibia, guided by people who live here",
-      "lead": "Suntrail is a local tour operator based in Windhoek. We plan private, tailor-made journeys across Namibia and on to Botswana, Zimbabwe, Zambia, Uganda and Mozambique.",
-      "primary": "Plan my trip",
-      "secondary": "See our tours",
-      "alt": "Red dunes of the Namib desert at Sossusvlei, Namibia"
-    },
-    "proof": [
-      {
-        "strong": "Local agency",
-        "text": "Our team is on the ground in Windhoek"
-      },
-      {
-        "strong": "Registered operator",
-        "text": "Namibia Tourism Board, reg. TSO00410"
-      },
-      {
-        "strong": "Travelife Partner",
-        "text": "Committed to responsible tourism"
-      },
-      {
-        "strong": "Reply within 24 hours",
-        "text": "Free quote, no obligation"
-      }
-    ],
-    "destinations": {
-      "title": "Namibia first, then its neighbours",
-      "lead": "We know Namibia road by road. From there, the same team takes you to five more countries that combine well with it."
-    },
-    "tours": {
-      "title": "Tours you can book or reshape",
-      "lead": "Each itinerary is a starting point. Change the dates, the pace or the lodges and we will re-quote it for you.",
-      "all": "See all tours",
-      "birding": "See birding tours",
-      "from": "From",
-      "days": "days",
-      "perPerson": "per person",
-      "onRequest": "Price on request",
-      "birdingFlag": "Birding",
-      "selfDrive": "Self-drive",
-      "guided": "Guided tour",
-      "birdingOnly": "Birding tours only",
-      "birdingHint": "Tours with strong birdlife on the route"
-    },
-    "birds": {
-      "title": "Birding tours",
-      "lead": "Southern and East Africa hold some of the continent's most sought-after birds. We build tours around them, with the right season, the right sites and guides who know the calls.",
-      "cta": "See birding tours",
-      "cta2": "Ask about a birding trip",
-      "items": [
-        {
-          "where": "Namibia",
-          "what": "The dune lark, found only in the Namib, plus near-endemics such as Rüppell's korhaan and Herero chat. Flamingos gather in their thousands at Walvis Bay lagoon."
-        },
-        {
-          "where": "Botswana",
-          "what": "Pel's fishing owl and African skimmer in the Okavango Delta, and big waterbird numbers along the Chobe River."
-        },
-        {
-          "where": "Zambia",
-          "what": "Southern carmine bee-eaters nest in the banks of the Luangwa River from late August to November."
-        },
-        {
-          "where": "Uganda",
-          "what": "More than 1,000 recorded species, including the shoebill in the Mabamba swamp near Entebbe."
-        },
-        {
-          "where": "Mozambique",
-          "what": "Gorongosa's forests and floodplains, and the coastal wetlands on the way to Bazaruto."
-        }
-      ]
-    },
-    "why": {
-      "title": "Why travellers choose Suntrail",
-      "lead": "We are a small team of local experts, guides and travel advisers. You deal with the people who actually run your trip.",
-      "alt": "Suntrail guide with travellers in Namibia"
-    },
-    "reviews": {
-      "title": "What our travellers say"
-    },
-    "faq": {
-      "title": "Questions before you book",
-      "lead": "Can't find your answer? Write to us and an adviser will reply within 24 hours.",
-      "contact": "Contact us",
-      "otherVisasQuestion": "Do I need a visa for Uganda, Zimbabwe or Zambia?",
-      "otherVisasAnswer": "Uganda issues an e-visa that you apply for online before you travel, and asks for a yellow fever vaccination certificate. Zimbabwe and Zambia issue visas on arrival to most European travellers, and the KAZA Univisa covers both countries on one visa. Rules change, so your adviser confirms the current formalities for your nationality when you book."
-    },
-    "close": {
-      "title": "Tell us where you want to go",
-      "text": "Share your dates, your budget and what you hope to see. A Suntrail adviser will come back within 24 hours with a first itinerary.",
-      "primary": "Request a quote",
-      "secondary": "Contact us"
-    },
-    "footer": {
-      "tagline": "Local tour operator in Windhoek. Tailor-made journeys in Namibia and across Southern and East Africa.",
-      "explore": "Explore",
-      "company": "Suntrail",
-      "contact": "Contact",
-      "address": "Windhoek, Namibia",
-      "registration": "NTB reg. TSO00410 · Travelife Partner",
-      "rights": "All rights reserved.",
-      "logoAlt": "Suntrail Tours & Safaris",
-      "home": "Suntrail home"
-    },
-    "destinationIndex": {
-      "title": "Where we take you",
-      "lead": "Namibia is our home and our main destination. The five countries around it are the ones we know well enough to plan with the same care.",
-      "metaTitle": "Destinations | Suntrail Tours & Safaris",
-      "metaDescription": "Namibia, Botswana, Zimbabwe, Zambia, Uganda and Mozambique: the six countries where Suntrail plans tailor-made journeys."
-    }
   }
 }

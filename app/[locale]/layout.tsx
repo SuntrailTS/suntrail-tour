@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import SiteHeader from "@/components/site/SiteHeader";
+import Header from "@/components/layout/Header";
 import ChunkLoadRecovery from "@/components/layout/ChunkLoadRecovery";
 import LegacyBackgrounds from "@/components/layout/LegacyBackgrounds";
 import LegacyScripts from "@/components/layout/LegacyScripts";
 import LegacyFaqAccordions from "@/components/layout/LegacyFaqAccordions";
+import PageChrome from "@/components/layout/PageChrome";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
@@ -20,8 +21,8 @@ export async function generateMetadata({
     ? "Namibia Safaris & Tailor-Made Tours | Suntrail Tours & Safaris"
     : "Safari en Namibie avec guide francophone | Suntrail Tours & Safaris";
   const description = isEnglish
-    ? "A local travel agency based in Windhoek, creating tailor-made journeys in Namibia, Botswana, Zimbabwe, Zambia, Uganda and Mozambique with expert local guides."
-    : "Agence locale basée à Windhoek. Voyages sur mesure en Namibie, au Botswana, au Zimbabwe, en Zambie, en Ouganda et au Mozambique, avec guides francophones et conseillers qui vous répondent en français.";
+    ? "A local travel agency based in Windhoek, creating tailor-made journeys in Namibia, Botswana and Southern Africa with expert local guides."
+    : "Agence locale basée à Windhoek. Voyages sur mesure en Namibie, au Botswana et aux chutes Victoria, avec guides francophones et conseillers qui vous répondent en français.";
 
   return {
   metadataBase: new URL("https://www.suntrailtours.com"),
@@ -30,8 +31,8 @@ export async function generateMetadata({
   keywords: [
     "safari Namibie",
     "voyage Botswana",
-    "safari Ouganda",
-    "gorilles Ouganda",
+    "circuit Rwanda",
+    "gorilles Rwanda",
     "chutes Victoria Zimbabwe",
     "delta Okavango",
     "safari Zambie",
@@ -75,7 +76,7 @@ const travelAgencySchema = {
   "@type": "TravelAgency",
   name: "Suntrail Tours & Safaris",
   description:
-    "Agence spécialisée dans les voyages privés sur mesure en Afrique australe : Namibie, Botswana, Zimbabwe, Zambie, Ouganda et Mozambique.",
+    "Agence spécialisée dans les voyages privés sur mesure en Afrique australe : Namibie, Botswana, Mozambique, Rwanda, Zimbabwe et Zambie.",
   url: "https://www.suntrailtours.com/fr/",
   logo: "/assets/images/logo/suntrail_logo.png",
   telephone: "+264813266654",
@@ -88,7 +89,7 @@ const travelAgencySchema = {
     "Namibie",
     "Botswana",
     "Mozambique",
-    "Ouganda",
+    "Rwanda",
     "Zimbabwe",
     "Zambie",
   ],
@@ -130,9 +131,10 @@ export default async function LocaleLayout({
       <NextIntlClientProvider>
         <ChunkLoadRecovery />
         <LegacyFaqAccordions />
-        <SiteHeader />
+        <Header />
         {children}
         <LegacyBackgrounds />
+        <PageChrome />
         <LegacyScripts />
       </NextIntlClientProvider>
     </>

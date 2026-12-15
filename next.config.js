@@ -52,17 +52,6 @@ const nextConfig = {
         destination: "/circuits",
         permanent: false,
       },
-      // Rwanda was replaced by Uganda; keep old links alive.
-      {
-        source: "/:locale(fr|en)/destination/rwanda",
-        destination: "/:locale/destination",
-        permanent: false,
-      },
-      {
-        source: "/destination/rwanda",
-        destination: "/destination",
-        permanent: false,
-      },
       {
         source: "/:locale(fr|en)/admin/:path*",
         destination: "/admin/:path*",
