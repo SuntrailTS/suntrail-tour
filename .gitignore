@@ -10,3 +10,11 @@ Suntrail Web 2026/
 
 # Sentry Config File
 .env.sentry-build-plugin
+
+# Local tooling
+.claude/
+*.tsbuildinfo
+
+# Any other env files (keep the example)
+.env.*
+!.env.example

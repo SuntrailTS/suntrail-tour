@@ -238,14 +238,16 @@ export default async function CircuitDetailPage({ params }: CircuitPageProps) {
               >
                 <span className="leading-none">{t("contactUs")}</span>
               </Link>
-              <Link
+              {/* A plain <a>: the locale-aware Link would prefix /fr or /en to the PDF path. */}
+              <a
                 href={circuit.donwnloadLink}
                 className="mt-3 !inline-flex !w-full !max-w-none items-center justify-center gap-2 whitespace-nowrap rts-btn btn-primary leading-none"
                 target="_blank"
+                rel="noopener"
               >
                 <Download className="h-6 w-6 shrink-0" />
                 <span className="leading-none">{t("downloadTour")}</span>
-              </Link>
+              </a>
             </div>
           </aside>
         </div>

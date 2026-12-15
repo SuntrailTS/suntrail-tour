@@ -4,8 +4,6 @@ export const circuitsData = [
   {
     id: 1,
     slug: "honeymoon-luxury",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: false,
     title: "Honeymoon Luxury",
     desc: "Un voyage en auto-tour en lodges en Namibie, entre désert du Namib, côte atlantique, art rupestre millénaire et faune sauvage d'Etosha — un circuit intimiste pensé pour les jeunes mariés.",
     excerpt:
@@ -238,8 +236,6 @@ export const circuitsData = [
   {
     id: 2,
     slug: "classique-14-jours",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: false,
     title: "Classique en 14 jours",
     desc: "Un voyage en auto-tour en lodges en Namibie. Circuit individuel de 13 jours au cœur des grands espaces namibiens : Kalahari, Namib, côte atlantique, Spitzkoppe, Twyfelfontein, Etosha et Waterberg.",
     excerpt:
@@ -583,8 +579,6 @@ export const circuitsData = [
   {
     id: 3,
     slug: "nature-12-jours",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: true,
     title: "Nature",
     desc: "Un voyage en auto-tour en lodges en Namibie. Circuit individuel de 12 jours au cœur des grands espaces namibiens : Kalahari, Sossusvlei, Skeleton Coast, Damaraland et Waterberg Plateau.",
     excerpt:
@@ -886,8 +880,6 @@ export const circuitsData = [
   {
     id: 4,
     slug: "classique-nord-sud-13-jours",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: false,
     title: "Classique du nord vers le sud",
     desc: "Un voyage en auto-tour en lodges en Namibie. Circuit individuel de 13 jours au cœur des grands espaces namibiens, du Waterberg à Etosha, en passant par le Damaraland, la côte atlantique, Sossusvlei et le Kalahari, jusqu'à Windhoek.",
     excerpt:
@@ -1212,8 +1204,6 @@ export const circuitsData = [
   {
     id: 5,
     slug: "nature-conservation-cote-sauvage-guide-prive",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: true,
     title: "Nature et conservation sur la côte sauvage avec guide privé",
     desc: "Un circuit accompagné de 13 jours en Namibie, avec guide francophone et chauffeur privé, dédié à la conservation de la faune : réserve de Na'ankuse, désert du Namib, Sossusvlei, Swakopmund, Damaraland, Etosha et fondation AfriCat.",
     excerpt:
@@ -1473,8 +1463,6 @@ export const circuitsData = [
   {
     id: 6,
     slug: "namibie-botswana-chutes-victoria-15-jours",
-    // Birding tours: itineraries whose route is strong for birdlife.
-    birding: true,
     title: "Namibie – Botswana – Chutes Victoria",
     desc: "Un circuit en 4x4 de 15 jours à travers trois pays d'Afrique australe : des plaines arides d'Etosha aux rives verdoyantes de l'Okavango, des chalets sur pilotis de la région du Zambèze aux rugissantes chutes Victoria. Conduite libre, lodges et camps sélectionnés pour leur cadre et leur qualité de service.",
     excerpt:
@@ -1718,5 +1706,646 @@ export const circuitsData = [
     },
     donwnloadLink:
       "/assets/circuits-doc/circuit-namibie-botswana-chutes-victoria.pdf",
+  },
+
+  {
+    id: 7,
+    slug: "ouganda-ornithologie-photo-21-jours",
+    title: "Ouganda – Safari ornithologique et photo nature",
+    desc: "Un voyage à travers les forêts, les zones humides, les montagnes et les savanes de l’Ouganda, du bec-en-sabot aux gorilles de montagne et aux étendues sauvages de Kidepo Valley. Cette expédition spécialisée s’adresse aux ornithologues, aux photographes animaliers et aux amoureux de la nature qui souhaitent découvrir la biodiversité exceptionnelle de l’Ouganda.",
+    excerpt: "21 jours en Ouganda, du bec-en-sabot de Mabamba aux gorilles de Bwindi et aux savanes de Kidepo Valley.",
+    highlights: [
+      "Recherche du bec-en-sabot dans les marais de Mabamba",
+      "Les oiseaux endémiques du rift Albertin à Mgahinga et Bwindi",
+      "Trek à la rencontre des gorilles de montagne à Bwindi",
+      "La discrète brève à poitrine verte dans la forêt de Kibale",
+      "La célèbre Royal Mile dans la forêt de Budongo",
+      "Sorties en bateau sur le lac Mburo, le canal de Kazinga et le Nil Victoria",
+      "Les chutes de Murchison, où le Nil s’engouffre dans une gorge étroite",
+      "Oiseaux des savanes sèches et grande faune à Kidepo Valley",
+    ],
+    categorie: "Safari photo/ornitho",
+    duration: "21",
+    price: "Sur devis",
+    image: "/assets/images/destination/ouganda/murchison-falls.webp",
+    inclus: [
+      "Land Cruiser 4x4 à toit ouvrant et carburant",
+      "Chauffeur-guide francophone",
+      "Hébergement et repas de l’arrivée au départ, selon le programme",
+      "Droits d’entrée dans les parcs nationaux et frais de conservation",
+      "Frais des sites ornithologiques",
+      "Sorties en bateau et en canoë à Mabamba, au lac Mburo, sur le canal de Kazinga et à Murchison Falls",
+      "Eau potable pendant tout le safari",
+      "Rangers et guides locaux lorsque nécessaire",
+      "Promenades nature",
+    ],
+    exclusions: [
+      "Vols internationaux",
+      "Visas d’entrée et de sortie",
+      "Permis de trek des gorilles de montagne",
+      "Permis de pistage des chimpanzés",
+      "Permis d’observation des singes dorés",
+      "Activités nocturnes facultatives",
+      "Boissons, blanchisserie, téléphone et dépenses personnelles",
+      "Taxes d’aéroport",
+      "Pourboires",
+      "Tout service non mentionné comme inclus",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        location: "Arrivée à Entebbe",
+        desc: "Accueil à l’aéroport et transfert à votre hébergement. Selon l’heure d’arrivée, possibilité d’observer les oiseaux dans les jardins botaniques d’Entebbe.",
+        activities: [
+          "Nuit : Jet Villas",
+        ],
+        images: [],
+      },
+      {
+        day: 2,
+        location: "Marais de Mabamba et lac Mburo",
+        desc: "Excursion en bateau dans les canaux de papyrus de Mabamba, site Ramsar, à la recherche du bec-en-sabot, puis route vers le parc national du lac Mburo avec des arrêts ornithologiques et un passage à l’Équateur.",
+        activities: [
+          "Nuit : Rwakobo Rock",
+        ],
+        images: [],
+      },
+      {
+        day: 3,
+        location: "Du lac Mburo à Mgahinga",
+        desc: "Sortie en bateau sur le lac Mburo le matin, à la recherche du grébifoulque d’Afrique et du pygargue vocifère, puis route vers les montagnes du sud-ouest, à l’approche du rift Albertin.",
+        activities: [
+          "Nuit : Travellers Rest, Kisoro",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/lake-bunyonyi.jpg",
+        ],
+      },
+      {
+        day: 4,
+        location: "Parc national de Mgahinga",
+        desc: "Exploration des forêts de montagne et des bambouseraies à la recherche des espèces endémiques du rift Albertin : touraco du Rwenzori, souimanga royal, batis du Rwenzori. Possibilité de suivre les singes dorés.",
+        activities: [
+          "Nuit : Travellers Rest, Kisoro",
+        ],
+        images: [],
+      },
+      {
+        day: 5,
+        location: "Route vers Ruhija, Bwindi",
+        desc: "Arrêts ornithologiques dans la forêt d’Echuya et les paysages montagneux environnants, à la recherche des espèces forestières à aire restreinte.",
+        activities: [
+          "Nuit : Broadbill Forest Camp",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/bwindi.jpg",
+        ],
+      },
+      {
+        day: 6,
+        location: "Forêt de Bwindi et gorilles de montagne",
+        desc: "Trek à la rencontre des gorilles de montagne dans la forêt impénétrable de Bwindi, ou programme consacré à l’observation des oiseaux forestiers pour ceux qui le préfèrent.",
+        activities: [
+          "Nuit : Broadbill Forest Camp",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/gorillas.jpeg",
+          "/assets/images/destination/ouganda/montain-gorila.jpg",
+          "/assets/images/destination/ouganda/gorille-de-montagne.jpg",
+          "/assets/images/destination/ouganda/bwindi.jpg",
+        ],
+      },
+      {
+        day: 7,
+        location: "De Ruhija à Buhoma",
+        desc: "Découverte des paysages forestiers de Bwindi et du secteur du « Neck », puis transfert vers le secteur de Buhoma.",
+        activities: [
+          "Nuit : Buhoma Community Rest Camp",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/mountain-gorilla-lodge.jpeg",
+          "/assets/images/destination/ouganda/bwindi.jpg",
+        ],
+      },
+      {
+        day: 8,
+        location: "Buhoma et parc national Queen Elizabeth",
+        desc: "Observation matinale des oiseaux forestiers, puis transfert par la région d’Ishasha, où l’on peut croiser éléphants et lions.",
+        activities: [
+          "Nuit : Bush Lodge",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/queen-elisabeth-park.jpg",
+        ],
+      },
+      {
+        day: 9,
+        location: "Parc national Queen Elizabeth",
+        desc: "Observation des oiseaux et de la faune dans la savane, puis excursion en bateau sur le canal de Kazinga : becs-en-ciseaux, pélicans, cigognes et hippopotames.",
+        activities: [
+          "Nuit : Bush Lodge",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/queen-elisabeth-park.jpg",
+          "/assets/images/destination/ouganda/mweya-lodge.avif",
+        ],
+      },
+      {
+        day: 10,
+        location: "De Queen Elizabeth à Kibale",
+        desc: "Route vers la forêt de Kibale, avec la possibilité de suivre les chimpanzés l’après-midi.",
+        activities: [
+          "Nuit : Guereza Canopy Lodge",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/kibale.jpeg",
+        ],
+      },
+      {
+        day: 11,
+        location: "Forêt de Kibale",
+        desc: "Départ matinal à la recherche de la brève à poitrine verte et d’autres espèces forestières remarquables, comme le touraco géant.",
+        activities: [
+          "Nuit : Guereza Canopy Lodge",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/kibale.jpeg",
+          "/assets/images/destination/ouganda/gorilla-chimps.jpg",
+        ],
+      },
+      {
+        day: 12,
+        location: "De Kibale à Masindi",
+        desc: "Route vers Masindi avec plusieurs arrêts ornithologiques en zones humides et boisées.",
+        activities: [
+          "Nuit : Masindi Hotel",
+        ],
+        images: [],
+      },
+      {
+        day: 13,
+        location: "Forêt de Budongo et Royal Mile",
+        desc: "Exploration de la Royal Mile, l’un des sites ornithologiques forestiers les plus réputés d’Ouganda : rollier à gorge bleue, calao à cuisses blanches, francolin de Nahan.",
+        activities: [
+          "Nuit : Masindi Hotel",
+        ],
+        images: [],
+      },
+      {
+        day: 14,
+        location: "Route vers Murchison Falls",
+        desc: "Entrée dans le plus grand parc national d’Ouganda, à travers des paysages boisés et des savanes.",
+        activities: [
+          "Nuit : Fort Murchison",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/murchison-falls.webp",
+        ],
+      },
+      {
+        day: 15,
+        location: "Parc national de Murchison Falls",
+        desc: "Observation des oiseaux et de la faune dans la savane du nord, puis excursion en bateau sur le Nil Victoria jusqu’au pied des chutes.",
+        activities: [
+          "Nuit : Fort Murchison",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/murchison-falls.webp",
+          "/assets/images/destination/ouganda/paraa-safari-lodge.jpg",
+        ],
+      },
+      {
+        day: 16,
+        location: "Exploration de Murchison Falls",
+        desc: "Nouvelle journée consacrée à l’observation des oiseaux et à la photographie animalière.",
+        activities: [
+          "Nuit : Fort Murchison",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/murchison-falls.webp",
+        ],
+      },
+      {
+        day: 17,
+        location: "Route vers Kidepo Valley",
+        desc: "Traversée des paysages spectaculaires du nord de l’Ouganda et de la région du Karamoja : montagnes, affleurements rocheux et savane sèche.",
+        activities: [
+          "Nuit : Kidepo Savanna Lodge",
+        ],
+        images: [],
+      },
+      {
+        day: "18-19",
+        location: "Parc national de Kidepo Valley",
+        desc: "Deux journées dans des savanes reculées, à la recherche du messager sagittaire, de l’autruche, du fauconnet d’Afrique et du grand calao d’Abyssinie, et des grands mammifères africains.",
+        activities: [
+          "Nuit : Kidepo Savanna Lodge",
+        ],
+        images: [],
+      },
+      {
+        day: 20,
+        location: "Route vers le sanctuaire de rhinocéros de Ziwa",
+        desc: "Début du retour vers le centre de l’Ouganda, avec une nuit au sanctuaire de Ziwa.",
+        activities: [
+          "Nuit : Ziwa Guest Banda",
+        ],
+        images: [],
+      },
+      {
+        day: 21,
+        location: "Retour à Entebbe et départ",
+        desc: "Transfert à l’aéroport international d’Entebbe pour votre vol retour.",
+        activities: [],
+        images: [],
+      },
+    ],
+    itineraryDetails: [
+      {
+        day: "1",
+        dates: "-",
+        site: "Arrivée à Entebbe",
+        hotel: "Jet Villas",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "2",
+        dates: "-",
+        site: "Marais de Mabamba et lac Mburo",
+        hotel: "Rwakobo Rock",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "3",
+        dates: "-",
+        site: "Du lac Mburo à Mgahinga",
+        hotel: "Travellers Rest, Kisoro",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "4",
+        dates: "-",
+        site: "Parc national de Mgahinga",
+        hotel: "Travellers Rest, Kisoro",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "5",
+        dates: "-",
+        site: "Route vers Ruhija, Bwindi",
+        hotel: "Broadbill Forest Camp",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "6",
+        dates: "-",
+        site: "Forêt de Bwindi et gorilles de montagne",
+        hotel: "Broadbill Forest Camp",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "7",
+        dates: "-",
+        site: "De Ruhija à Buhoma",
+        hotel: "Buhoma Community Rest Camp",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "8",
+        dates: "-",
+        site: "Buhoma et parc national Queen Elizabeth",
+        hotel: "Bush Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "9",
+        dates: "-",
+        site: "Parc national Queen Elizabeth",
+        hotel: "Bush Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "10",
+        dates: "-",
+        site: "De Queen Elizabeth à Kibale",
+        hotel: "Guereza Canopy Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "11",
+        dates: "-",
+        site: "Forêt de Kibale",
+        hotel: "Guereza Canopy Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "12",
+        dates: "-",
+        site: "De Kibale à Masindi",
+        hotel: "Masindi Hotel",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "13",
+        dates: "-",
+        site: "Forêt de Budongo et Royal Mile",
+        hotel: "Masindi Hotel",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "14",
+        dates: "-",
+        site: "Route vers Murchison Falls",
+        hotel: "Fort Murchison",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "15",
+        dates: "-",
+        site: "Parc national de Murchison Falls",
+        hotel: "Fort Murchison",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "16",
+        dates: "-",
+        site: "Exploration de Murchison Falls",
+        hotel: "Fort Murchison",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "17",
+        dates: "-",
+        site: "Route vers Kidepo Valley",
+        hotel: "Kidepo Savanna Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "18-19",
+        dates: "-",
+        site: "Parc national de Kidepo Valley",
+        hotel: "Kidepo Savanna Lodge",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "20",
+        dates: "-",
+        site: "Route vers le sanctuaire de rhinocéros de Ziwa",
+        hotel: "Ziwa Guest Banda",
+        room: "Chambre double",
+        pension: "Pension complète",
+      },
+      {
+        day: "21",
+        dates: "-",
+        site: "Retour à Entebbe et départ",
+        hotel: "-",
+        room: "-",
+        pension: "-",
+      },
+    ],
+    category: "Circuit accompagné",
+    type: "nature",
+    people: 2,
+    vehicle: "Land Cruiser 4x4 à toit ouvrant et vitres coulissantes",
+    countries: [
+      "Ouganda",
+    ],
+    departureFrom: "Entebbe, Ouganda",
+    returnTo: "Aéroport international d'Entebbe, Ouganda",
+    // The animated route map only covers Namibia.
+    animatedMap: false,
+    tripFacts: {
+      transport: "Land Cruiser 4x4 à toit ouvrant et vitres coulissantes",
+      accommodation: "Lodges et camps sélectionnés",
+      departureFrom: "Entebbe, Ouganda",
+      bestSeason: "Juin à septembre et décembre à février (saisons sèches)",
+      tourType: "Safari guidé, ornithologie et photographie nature",
+      meals: "Pension complète selon le programme",
+      language: "Chauffeur-guide francophone",
+      groupSize: "Départs privés et petits groupes",
+    },
+    donwnloadLink: "/assets/circuits-doc/circuit-ouganda-ornithologie-21-jours-fr.pdf",
+  },
+
+  {
+    id: 8,
+    slug: "ouganda-endemiques-rift-albertin-16-jours",
+    title: "Ouganda – Endémiques du rift Albertin",
+    desc: "Un circuit ornithologique de 16 jours consacré aux oiseaux du rift Albertin : le bec-en-sabot de Mabamba, les forêts de montagne de Mgahinga, Echuya et Bwindi, trois jours de trek dans les monts Rwenzori et la forêt de Semliki, aux portes de l’Afrique centrale. Trek des gorilles en option.",
+    excerpt: "16 jours d’ornithologie en Ouganda, du bec-en-sabot de Mabamba aux forêts de Bwindi, aux monts Rwenzori et à Semliki.",
+    highlights: [
+      "Le bec-en-sabot dans les papyrus de Mabamba, en pirogue communautaire",
+      "Les endémiques du rift Albertin à Mgahinga, Echuya, Ruhija et Bwindi",
+      "L’eurylaime de Grauer et la bouscarle de Grauer au marais de Mubwindi",
+      "Trek des gorilles de montagne à Bwindi, en option",
+      "Trois jours de trek ornithologique dans les monts Rwenzori, jusqu’à 3 430 m",
+      "La forêt de Semliki et ses espèces d’Afrique centrale, dont plusieurs calaos",
+      "Les lions grimpeurs du secteur d’Ishasha",
+    ],
+    categorie: "Safari photo/ornitho",
+    duration: "16",
+    price: "Sur devis",
+    image: "/assets/images/destination/ouganda/bwindi.jpg",
+    inclus: [
+      "Accueil à l’aéroport international d’Entebbe et transfert à l’hôtel",
+      "Guide ornithologue francophone pendant tout le circuit",
+      "Pirogue communautaire à Mabamba et croisière sur le lac Mburo",
+      "Trek de trois jours dans les monts Rwenzori",
+    ],
+    exclusions: [
+      "Permis de trek des gorilles (activité en option)",
+      "Vols internationaux",
+      "Visas",
+      "Équipement personnel de trek (sac de couchage, vêtements chauds)",
+    ],
+    itinerary: [
+      {
+        day: 1,
+        location: "Arrivée à Entebbe",
+        desc: "Notre équipe vous accueille à l’aéroport international d’Entebbe et vous conduit à votre hôtel pour vous reposer. Si l’horaire le permet, première sortie au jardin botanique d’Entebbe, où plusieurs espèces de souimangas et de tisserins, dont le tisserin noir de Vieillot, offrent une belle entrée en matière.",
+        activities: [
+          "En option : sortie ornithologique au jardin botanique d’Entebbe",
+        ],
+        images: [],
+      },
+      {
+        day: 2,
+        location: "Marais de Mabamba et route vers le lac Mburo",
+        desc: "Départ matinal pour le marais de Mabamba, zone importante pour la conservation des oiseaux, où une pirogue communautaire nous emmène dans les chenaux de papyrus à la recherche du bec-en-sabot. Le jacana à poitrine dorée, le vanneau à ailes blanches, le guêpier à poitrine bleue et le gonolek des papyrus y sont fréquents. Route ensuite vers le parc national du lac Mburo, ses collines et ses rives, avec le barbican à face rouge et le barbican à collier en arrivant.",
+        activities: [
+          "Pirogue communautaire à Mabamba",
+          "Recherche du bec-en-sabot",
+        ],
+        images: [],
+      },
+      {
+        day: 3,
+        location: "Lac Mburo, puis route vers Mgahinga",
+        desc: "Sortie en bateau paisible sur le lac Mburo à la recherche du discret grébifoulque d’Afrique, du bihoreau à dos blanc et du francolin à cou roux. Nous prenons ensuite la route du parc national des gorilles de Mgahinga, à l’extrême sud-ouest du pays, au pied des volcans des Virunga.",
+        activities: [
+          "Croisière ornithologique sur le lac Mburo",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/lake-bunyonyi.jpg",
+        ],
+      },
+      {
+        day: 4,
+        location: "Parc national des gorilles de Mgahinga",
+        desc: "Une journée dans les forêts de montagne de Mgahinga, consacrée aux endémiques du rift Albertin : touraco du Ruwenzori, indicateur nain, souimanga de Stuhlmann et cossyphe d’Archer, dont le chant résonne sous la canopée. Avec de la chance, plusieurs fauvettes de sous-bois et des sénégalis de forêt se montrent le long des sentiers.",
+        activities: [
+          "Randonnée ornithologique en forêt de montagne",
+        ],
+        images: [],
+      },
+      {
+        day: 5,
+        location: "Forêt d’Echuya et Ruhija",
+        desc: "Route vers Ruhija avec un long arrêt dans la réserve forestière d’Echuya, riche de plus de 150 espèces : souimanga royal, souimanga à tête bleue, batis du Ruwenzori et gladiateur de Doherty. Balade tranquille l’après-midi autour de Ruhija pour le tisserin étrange, l’apalis du Ruwenzori, l’apalis à face noire et les bandes de touracos à bec noir.",
+        activities: [
+          "Arrêt ornithologique en forêt d’Echuya",
+          "Balade autour de Ruhija",
+        ],
+        images: [],
+      },
+      {
+        day: 6,
+        location: "Marche jusqu’au marais de Mubwindi",
+        desc: "Randonnée dans la forêt impénétrable de Bwindi, classée au patrimoine mondial de l’UNESCO, jusqu’au marais de Mubwindi. C’est l’un des meilleurs sites pour l’eurylaime de Grauer et la bouscarle de Grauer, deux des oiseaux les plus recherchés du rift Albertin. En chemin, le gladiateur de Lagden et de nombreuses autres spécialités forestières complètent la journée.",
+        activities: [
+          "Randonnée en forêt jusqu’au marais de Mubwindi",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/bwindi.jpg",
+        ],
+      },
+      {
+        day: 7,
+        location: "Gorilles en option, puis Buhoma par « the Neck »",
+        desc: "Pour ceux qui le souhaitent, trek à la rencontre d’une famille de gorilles de montagne après un briefing au quartier général du parc ; la marche dure d’une à huit heures selon la position du groupe. Nous rejoignons ensuite Buhoma en observant les oiseaux, avec un arrêt à « the Neck », haut lieu ornithologique où l’on recherche le guêpier noir, le gobemouche de Cassin et la bergeronnette à longue queue.",
+        activities: [
+          "Trek des gorilles de montagne (en option)",
+          "Arrêt ornithologique à « the Neck »",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/gorillas.jpeg",
+          "/assets/images/destination/ouganda/montain-gorila.jpg",
+        ],
+      },
+      {
+        day: 8,
+        location: "Journée sur le sentier principal de Buhoma",
+        desc: "Journée complète sur le sentier principal de Buhoma, à travers les différents habitats de Bwindi. Les bulbuls forestiers, nombreux et parfois difficiles à identifier, sont à l’honneur, ainsi que plusieurs endémiques du rift Albertin et les grives de terre. Avec un peu de chance, l’aigle de Cassin et l’aigle d’Ayres passent au-dessus de la canopée.",
+        activities: [
+          "Journée d’ornithologie en forêt",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/bwindi.jpg",
+        ],
+      },
+      {
+        day: 9,
+        location: "Par Ishasha vers les monts Rwenzori",
+        desc: "Route vers Kasese, au pied des monts Rwenzori, les « montagnes de la Lune », par le secteur d’Ishasha du parc national Queen Elizabeth, célèbre pour ses lions grimpeurs. Buffles, éléphants, topis, cobs de l’Ouganda, cobes defassa et phacochères peuplent la savane, et les boisements d’acacias offrent de nombreux arrêts ornithologiques.",
+        activities: [
+          "Traversée du secteur d’Ishasha (lions grimpeurs)",
+        ],
+        images: [
+          "/assets/images/destination/ouganda/queen-elisabeth-park.jpg",
+        ],
+      },
+      {
+        day: 10,
+        location: "Trek dans les Rwenzori : jusqu’à Nyabitaba",
+        desc: "Début du trek dans les monts Rwenzori, par la forêt de la crête de Kyambogho et ses vues sur la vallée de la Mubuku. Colobes d’Angola, colobes guérézas et singes bleus accompagnent la montée, et parfois le discret cercopithèque de L’Hoest. Autour du refuge de Nyabitaba, à 2 651 m, nous recherchons le touraco du Ruwenzori et le souimanga de Stuhlmann.",
+        activities: [
+          "Trek en montagne jusqu’à 2 651 m",
+        ],
+        images: [],
+      },
+      {
+        day: 11,
+        location: "Rwenzori : Lower Bigo Bog et refuge John Matte",
+        desc: "Deuxième jour de trek vers le marais de Lower Bigo et le refuge John Matte, à 3 430 m, à travers des écosystèmes étagés jusqu’à l’étonnante forêt de bruyères géantes. Le souimanga de Johnston et le pigeon rameron font partie des oiseaux de haute altitude recherchés.",
+        activities: [
+          "Trek en montagne jusqu’à 3 430 m",
+        ],
+        images: [],
+      },
+      {
+        day: 12,
+        location: "Descente des Rwenzori",
+        desc: "Dernière sortie matinale au marais de Bigo, puis descente vers Nyabitaba, où les plus attentifs repèrent parfois le caméléon à trois cornes du Ruwenzori. À emporter pour le trek : sac de couchage, chaussures de montagne, chaussettes et sous-vêtements chauds en laine, pull, bonnet et gants, vêtements de pluie chauds, lampe frontale, chapeau et crème solaire, bâton de marche et médicaments personnels.",
+        activities: [
+          "Sortie ornithologique matinale au marais de Bigo",
+        ],
+        images: [],
+      },
+      {
+        day: 13,
+        location: "Vers le parc national de Semliki",
+        desc: "Balade ornithologique autour du lodge le matin, puis transfert vers le parc national de Semliki après le déjeuner, jumelles à portée de main pour les dernières observations de la route.",
+        activities: [],
+        images: [],
+      },
+      {
+        day: "14-15",
+        location: "Deux jours dans la forêt de Semliki",
+        desc: "Deux journées sur le sentier de Kirumia et dans les forêts de Semliki, prolongement de la grande forêt du bassin du Congo. On y trouve des espèces d’Afrique centrale absentes du reste de l’Afrique de l’Est : calao à casque noir, calao siffleur, calao à huppe blanche, serpentaire du Congo, indicateur à queue-en-lyre, râle à pieds rouges, canard de Hartlaub ou encore nicator à gorge jaune.",
+        activities: [
+          "Sentier de Kirumia",
+          "Espèces d’Afrique centrale",
+        ],
+        images: [],
+      },
+      {
+        day: 16,
+        location: "Retour à Entebbe",
+        desc: "Route retour vers Kampala et Entebbe, ponctuée d’arrêts pour les espèces de lisière et les rapaces, avant votre vol retour.",
+        activities: [],
+        images: [],
+      },
+    ],
+    category: "Circuit accompagné",
+    type: "nature",
+    people: 2,
+    vehicle: "Véhicule de safari 4x4 avec chauffeur-guide",
+    countries: [
+      "Ouganda",
+    ],
+    departureFrom: "Entebbe, Ouganda",
+    returnTo: "Aéroport international d’Entebbe, Ouganda",
+    // The animated route map only covers Namibia.
+    animatedMap: false,
+    tripFacts: {
+      transport: "Véhicule de safari 4x4 avec chauffeur-guide",
+      accommodation: "Écolodges et camps de safari, refuges de montagne dans les Rwenzori",
+      departureFrom: "Entebbe, Ouganda",
+      bestSeason: "Juin à août et décembre à février (pistes plus sèches)",
+      tourType: "Circuit ornithologique guidé, endémiques du rift Albertin",
+      meals: "Précisés dans votre devis",
+      language: "Guide ornithologue francophone",
+      groupSize: "Voyage privatif ou petit groupe",
+    },
+    donwnloadLink: "#",
   },
 ];  

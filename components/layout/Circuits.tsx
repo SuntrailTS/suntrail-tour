@@ -14,7 +14,6 @@ import {
 } from "@/components/ui/pagination";
 import { circuitsData } from "@/data/circuits";
 import {
-  Bird,
   CalendarDays,
   ChevronDown,
   ChevronLeft,
@@ -327,7 +326,7 @@ function FilterGroup({
   );
 }
 
-function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
+function Circuits() {
   const t = useTranslations("Tours");
   const filterValueTranslations = t.raw("filterValueTranslations") as Record<string, string>;
   const circuitTranslations = t.raw("circuitTranslations") as Record<string, Partial<Circuit>>;
@@ -335,13 +334,6 @@ function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
   const [category, setCategory] = useState("all");
   const [type, setType] = useState("all");
   const [people, setPeople] = useState("all");
-  const [birdingOnly, setBirdingOnly] = useState(initialBirding);
-  const site = useTranslations("Site");
-
-  // "Birding tours" links arrive as /circuits?birding=1; the page passes it in.
-  useEffect(() => {
-    setBirdingOnly(initialBirding);
-  }, [initialBirding]);
   const [view, setView] = useState<ViewMode>("grid");
   const [currentPage, setCurrentPage] = useState(1);
 
@@ -382,17 +374,10 @@ function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
         category === "all" || circuit.categorie === category;
       const matchesType = type === "all" || circuit.type === type;
       const matchesPeople = people === "all" || String(circuit.people) === people;
-      const matchesBirding = !birdingOnly || circuit.birding;
 
-      return (
-        matchesSearch &&
-        matchesCategory &&
-        matchesType &&
-        matchesPeople &&
-        matchesBirding
-      );
+      return matchesSearch && matchesCategory && matchesType && matchesPeople;
     });
-  }, [birdingOnly, category, people, query, type]);
+  }, [category, people, query, type]);
 
   const totalPages = Math.max(
     1,
@@ -407,7 +392,7 @@ function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
 
   useEffect(() => {
     setCurrentPage(1);
-  }, [birdingOnly, category, people, query, type]);
+  }, [category, people, query, type]);
 
   useEffect(() => {
     if (currentPage > totalPages) {
@@ -424,7 +409,6 @@ function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
     setCategory("all");
     setType("all");
     setPeople("all");
-    setBirdingOnly(false);
     setCurrentPage(1);
   };
 
@@ -590,20 +574,10 @@ function Circuits({ initialBirding = false }: { initialBirding?: boolean }) {
 
               <div className="col-xl-9 col-lg-8">
                 <div className="filter-small-top-full mb--30">
-                  <div className="left-filter st-birding-row">
+                  <div className="left-filter">
                     <span>
                       {filteredCircuits.length} {t("toursFound")}
                     </span>
-                    <button
-                      type="button"
-                      className="st-birding-switch"
-                      aria-pressed={birdingOnly}
-                      title={site("tours.birdingHint")}
-                      onClick={() => setBirdingOnly((value) => !value)}
-                    >
-                      <Bird size={18} aria-hidden="true" />
-                      {site("tours.birdingOnly")}
-                    </button>
                   </div>
                   <div className="ml-auto flex shrink-0 flex-nowrap items-center justify-end gap-2">
                     {/* <Button

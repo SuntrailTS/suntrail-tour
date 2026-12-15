@@ -1,19 +1,4 @@
-import { Albert_Sans, Marcellus } from "next/font/google";
 import "./globals.css";
-import "./redesign.css";
-
-const display = Marcellus({
-  subsets: ["latin", "latin-ext"],
-  weight: "400",
-  variable: "--font-display",
-  display: "swap",
-});
-
-const body = Albert_Sans({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-body",
-  display: "swap",
-});
 
 export const metadata = {
   title: "Suntrail Tours & Safaris",
@@ -26,7 +11,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="fr" className={`${display.variable} ${body.variable}`}>
+    <html lang="fr">
       <head>
         <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favicon.ico" />
         <link rel="stylesheet" href="/assets/css/plugins/swiper.min.css" />

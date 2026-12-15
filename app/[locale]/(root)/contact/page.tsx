@@ -76,7 +76,7 @@ export default async function ContactPage() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-45"
           style={{
-            backgroundImage: "url('/assets/images/destination/namibia/grand-tour.jpg')",
+            backgroundImage: "url('/assets/images/breadcrumb/08.webp')",
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#1B2420]/95 via-[#1B2420]/78 to-[#1B2420]/45" />

@@ -51,7 +51,7 @@ async function page() {
       {/* Hero Section */}
       <section className="relative min-h-[88vh] overflow-hidden bg-[#13231F] px-6 py-28 text-white md:py-44">
         <Image
-          src="/assets/images/destination/namibia/Damaraland.jpg"
+          src="/assets/images/breadcrumb/02.webp"
           alt={t("agencyHeroAlt")}
           fill
           priority

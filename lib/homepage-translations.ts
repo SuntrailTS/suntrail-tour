@@ -128,6 +128,7 @@ const translations: Array<[string, HomepageKey]> = [
   ["Namibie", "namibia"],
   ["Botswana", "botswana"],
   ["Mozambique", "mozambique"],
+  ["Ouganda", "uganda"],
   ["Rwanda", "rwanda"],
   ["Zambie", "zambia"],
   ["Zimbabwe", "zimbabwe"],
